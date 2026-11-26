@@ -1031,7 +1031,7 @@ $("excelFile").onchange = async () => {
    서버의 '현재 결과'는 모든 방문자가 공유하므로 화면에는 쓰지 않는다.
    이 PC에서 직접 추출하거나 엑셀로 불러온 결과만 IndexedDB에 저장해 다시 보여준다. */
 const LOCAL_DB = "nq-history",
-  CLAIM_HASH = "05f408263e61d758c1a8ba0dd1088aa96f2a94769875a685bf08a50fd28d4612";
+  CLAIM_HASH = "" /* 이관 시 비움: 쓰려면 원하는 코드의 SHA-256을 넣기 */;
 function idb() {
   return new Promise((res, rej) => {
     try {
@@ -1075,7 +1075,7 @@ async function sha256(t) {
 async function claimFromUrl() {
   const u = new URL(location.href),
     code = u.searchParams.get("claim");
-  if (!code) return false;
+  if (!code || !CLAIM_HASH) return false;
   u.searchParams.delete("claim");
   history.replaceState(null, "", u.pathname + u.search + u.hash);
   if ((await sha256(code)) !== CLAIM_HASH) return false;

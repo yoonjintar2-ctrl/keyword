@@ -1151,7 +1151,8 @@ document.addEventListener("pointerdown", (e) => {
     !$("panelBody").hidden &&
     !busy &&
     !$("queryPanel").contains(e.target) &&
-    !$("replaceDialog").open
+    !$("replaceDialog").open &&
+    !$("leaveDialog").open
   )
     setPanel(false);
 });
@@ -1170,6 +1171,7 @@ async function init() {
   setDraft([
     { id: "analysis", name: "BMW", keywords: ["BMW", "BMWX3", "BMWX5"] },
   ]);
+  setPanel(true); // 처음 접속하면 키워드 입력창을 펼쳐 둔다
   await loadInsights();
   await Promise.allSettled([
     reloadData(),

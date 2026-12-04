@@ -218,7 +218,7 @@ function legend(id, series) {
   });
 }
 function adopt(data, gs, label = "현재 결과", opts = {}) {
-  if (opts.persist !== false) saveLocal({ data, groups: gs, label: label === "새 추출 완료" || label === "엑셀에서 복원" ? "이 PC에 저장된 결과" : label });
+  setUnsaved(label === "새 추출 완료");
   dataset = {
     ...data,
     analysis: { brand: data.analysis?.brand || "전체 키워드" },
@@ -719,7 +719,7 @@ async function execute(job, started = false) {
     adopt(data, config.groups, "새 추출 완료");
     currentJob = null;
     await loadQuota();
-    toast(data.models.length + "개 키워드 추출을 완료했습니다.");
+    toast(data.models.length + "개 키워드 추출 완료 · 결과는 저장되지 않으니 '전체 엑셀'로 내려받아 두세요.");
   } catch (e) {
     $("runProgress").hidden = false;
     $("runTitle").textContent = "추출을 완료하지 못했습니다.";
@@ -815,7 +815,7 @@ $("extract").onclick = () => {
         adopt(res.data, res.groups, "새 추출 완료");
         currentJob = null;
         loadQuota();
-        toast(res.data.models.length + "개 키워드 추출을 완료했습니다.");
+        toast(res.data.models.length + "개 키워드 추출 완료 · 결과는 저장되지 않으니 '전체 엑셀'로 내려받아 두세요.");
       } catch (e) {
         const msg = await lockMessage(e);
         $("runProgress").hidden = false;
@@ -975,8 +975,9 @@ $("downloadAll").onclick = async () => {
       ".xlsx";
     a.click();
     setTimeout(() => URL.revokeObjectURL(url), 30000);
+    setUnsaved(false);
     toast(
-      "엑셀 다운로드를 시작했습니다. 날짜·지수 복원 정보도 함께 저장됩니다.",
+      "엑셀 다운로드를 시작했습니다. 다시 볼 때는 '기존 분석 불러오기'로 이 파일을 여세요.",
     );
   } catch (e) {
     toast(e.message);
@@ -1027,86 +1028,62 @@ $("excelFile").onchange = async () => {
     $("excelFile").value = "";
   }
 };
-/* ---------- 분석 히스토리: 이 브라우저(PC)에만 보관 ----------
-   서버의 '현재 결과'는 모든 방문자가 공유하므로 화면에는 쓰지 않는다.
-   이 PC에서 직접 추출하거나 엑셀로 불러온 결과만 IndexedDB에 저장해 다시 보여준다. */
-const LOCAL_DB = "nq-history",
-  CLAIM_HASH = "" /* 이관 시 비움: 쓰려면 원하는 코드의 SHA-256을 넣기 */;
-function idb() {
-  return new Promise((res, rej) => {
-    try {
-      const r = indexedDB.open(LOCAL_DB, 1);
-      r.onupgradeneeded = () => r.result.createObjectStore("kv");
-      r.onsuccess = () => res(r.result);
-      r.onerror = () => rej(r.error);
-    } catch (e) {
-      rej(e);
-    }
-  });
+/* ---------- 결과는 저장하지 않는다 ----------
+   새로고침하면 화면이 처음 상태로 돌아간다. 보관은 '전체 엑셀' 파일로 하고,
+   다시 볼 때는 '기존 분석 불러오기'로 연다. 엑셀로 받지 않은 새 추출 결과가 있으면
+   새로고침·창 닫기 전에 경고한다. */
+let unsaved = false;
+function setUnsaved(v) {
+  unsaved = !!v;
+  $("downloadAll").classList.toggle("needs-save", unsaved);
+  $("downloadAll").title = unsaved ? "아직 저장하지 않은 결과가 있습니다. 새로고침하면 사라집니다." : "";
 }
-async function saveLocal(entry) {
-  try {
-    const db = await idb();
-    await new Promise((res, rej) => {
-      const tx = db.transaction("kv", "readwrite");
-      tx.objectStore("kv").put({ ...entry, saved_at: new Date().toISOString() }, "current");
-      tx.oncomplete = res;
-      tx.onerror = () => rej(tx.error);
-    });
-  } catch {}
-}
-async function loadLocal() {
-  try {
-    const db = await idb();
-    return await new Promise((res) => {
-      const r = db.transaction("kv").objectStore("kv").get("current");
-      r.onsuccess = () => res(r.result || null);
-      r.onerror = () => res(null);
-    });
-  } catch {
-    return null;
-  }
-}
-async function sha256(t) {
-  const b = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(t));
-  return [...new Uint8Array(b)].map((x) => x.toString(16).padStart(2, "0")).join("");
-}
-/* 주인 PC 1회 등록: ?claim=코드 로 열면 서버의 마지막 결과를 이 PC 히스토리로 가져온다 */
-async function claimFromUrl() {
-  const u = new URL(location.href),
-    code = u.searchParams.get("claim");
-  if (!code || !CLAIM_HASH) return false;
-  u.searchParams.delete("claim");
-  history.replaceState(null, "", u.pathname + u.search + u.hash);
-  if ((await sha256(code)) !== CLAIM_HASH) return false;
-  const [data, config] = await Promise.all([api("/api/data"), api("/api/groups")]);
-  if (!data?.models?.length) return false;
-  await saveLocal({ data, groups: config.groups, label: "이 PC에 저장된 결과" });
-  toast("마지막 분석 결과를 이 PC 히스토리로 가져왔습니다.");
-  return true;
-}
+/* 예전 버전이 이 PC 브라우저에 남긴 히스토리는 지운다 */
+try {
+  indexedDB.deleteDatabase("nq-history");
+} catch {}
 function showEmpty() {
   dataset = null;
   $("results").hidden = true;
   $("empty").hidden = false;
   $("empty").textContent =
-    "이 PC에서 조회한 분석이 없습니다. 왼쪽 위 '키워드 쿼리 추출'로 검색하거나, 상단 '기존 분석 불러오기'로 저장해 둔 엑셀을 여세요.";
+    "조회한 분석이 없습니다. 왼쪽 위 '키워드 쿼리 추출'로 검색하거나, 상단 '기존 분석 불러오기'로 저장해 둔 엑셀을 여세요. 결과는 사이트에 저장되지 않으니 다 본 뒤 '전체 엑셀'로 내려받아 두세요.";
   if ($("resultDate")) $("resultDate").textContent = "";
 }
-async function reloadData() {
-  if (busy) return;
-  try {
-    await claimFromUrl().catch(() => false);
-    const local = await loadLocal();
-    if (local?.data?.models?.length) adopt(local.data, local.groups || [], local.label || "이 PC에 저장된 결과", { persist: false });
-    else showEmpty();
-    loadQuota();
-  } catch (e) {
-    toast(e.message);
-    showEmpty();
-  }
+function reloadData() {
+  showEmpty();
+  loadQuota();
 }
-$("reloadData").onclick = reloadData;
+/* 새로고침 전 경고: 브라우저 새로고침 버튼·창 닫기는 기본 경고창, F5·Ctrl+R과 상단 버튼은 저장 안내창 */
+window.addEventListener("beforeunload", (e) => {
+  if (!unsaved && !busy) return;
+  e.preventDefault();
+  e.returnValue = "";
+});
+function guardedReload() {
+  if (busy) return toast("추출이 끝난 뒤 새로고침하세요.");
+  if (!unsaved) return location.reload();
+  $("leaveDialog").showModal();
+}
+$("reloadData").onclick = guardedReload;
+document.addEventListener("keydown", (e) => {
+  const k = e.key?.toLowerCase();
+  if (k === "f5" || ((e.ctrlKey || e.metaKey) && k === "r")) {
+    if (!unsaved && !busy) return;
+    e.preventDefault();
+    guardedReload();
+  }
+});
+$("leaveSave").onclick = () => {
+  $("downloadAll").click();
+  $("leaveDialog").close();
+  setTimeout(() => location.reload(), 2000);
+};
+$("leaveDiscard").onclick = () => {
+  setUnsaved(false);
+  location.reload();
+};
+$("leaveCancel").onclick = () => $("leaveDialog").close();
 /* 기간 빠른 선택: 오늘(=어제까지) 기준 / 연도별 */
 const kstToday = () => new Date().toLocaleDateString("sv-SE", { timeZone: "Asia/Seoul" }),
   dayShift = (d, n) => new Date(Date.parse(d) + n * 86400000).toISOString().slice(0, 10);

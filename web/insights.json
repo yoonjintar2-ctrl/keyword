@@ -3,6 +3,676 @@
  "note": "보조 지표·이슈 데이터. keywords 중 하나라도 현재 분석 키워드와 겹치고 날짜가 맞을 때만 표시.",
  "analyses": [
   {
+   "job_id": null,
+   "collected_from": "2026-12-03T13:13:02.631Z",
+   "keywords": [
+    "흑백요리사",
+    "대홍수",
+    "다이루어질지니",
+    "자백의대가",
+    "은중과상연",
+    "솔로지옥",
+    "이사랑통역되나요",
+    "레이디두아",
+    "사냥개들",
+    "애마",
+    "월간남친",
+    "당신이죽였다",
+    "크라임씬제로",
+    "원더풀스",
+    "피지컬아시아",
+    "캐셔로",
+    "기묘한이야기"
+   ],
+   "start_date": "2025-08-01",
+   "end_date": "2026-06-30",
+   "collected_at": "2026-12-04T05:51:58.154Z",
+   "auto": true,
+   "sources": [
+    "구글 뉴스"
+   ],
+   "search_terms": [
+    "레이디두아",
+    "이사랑통역되나요",
+    "다이루어질지니",
+    "원더풀스",
+    "넷플릭스 화제작"
+   ],
+   "notes": [
+    "네이버 검색 API 키 없음 — 블로그 발화량·화제글 미수집"
+   ],
+   "aux": [],
+   "issues": [
+    {
+     "date": "2025-09-29",
+     "title": "다 이루어질지니",
+     "summary": "이날 관련 보도 33건. 대표 기사: 다 이루어질지니 - 더리포트",
+     "source": "더리포트",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1GSjBwc2c3UWs0U0NySlF4WFRCWDZ3RlgtYk9PcHdYNElleWE2bFFpV0hrY0piVnBCU0tYMm1nX0taemduUDFfYnNpWnhMalpaZ241WEtGczVjakduTjkzbk5jQVZ3azdkT2xRZUx3?oc=5",
+     "related": [
+      {
+       "title": "[Y현장] 김우빈, '다 이루어질지니' 연출 교체 사태에 \"아쉬운 마음 있지만\" - YTN",
+       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA4X2d0T0lWUmY4X1g0NWs5UkZFbFdzRUVCXzdyWWhWQk9JTVJBWnNZSllMMGRvWlc1MzdOVG9meWdUWTNIWUFCbDFWazF5b1ZQbVFxQjZvNW5OdmNnT2c?oc=5",
+       "source": "YTN"
+      },
+      {
+       "title": "넷플릭스 '다 이루어질지니' 제작 발표 - 연합뉴스",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0tdlgyVDdkcnc2QlBjS3NNTF9LMHgwY3NNSHg3MkVCTFF6MUhabVFiVGU3Qktnem9PcklKVGFiaS1fU2I3VDVxWVVHS0xMa3pwRVBTOUtuMFJqVjDSAWBBVV95cUxPRWRCcmtwUDNPd1hqZFNGR0NMSDNhUW1rOVpqUzFjc242TWVRM2E0aVlfNHpzQnlmU2JWY2lNUW5BZHFnd0lOOG9uWUtiOWMwa2NXUnhVQmhfd2VhbTFRWHE?oc=5",
+       "source": "연합뉴스"
+      },
+      {
+       "title": "[SC현장] \"가족끼리 보세요\"..'지니' 김우빈♥'사패' 수지 '다 이루어질지니'로 황금연휴 점령 (종합) - 조선일보",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQY3FTR2g0N2luZi1ubjJoQTJ1Um1Ua0ZtRFh4a3ZWVTdCSXVRQnpYaUV1dE84bG04LXlBUjhleENTdnNaOTdxZVJ4S3BadVNYVGJfM3JpY0s0d2hVdVJScFZrcjZ3dEo2aXoxMkhfS0lUWFhzZWdHXzBtbjBuVmVKWWRqRS1LT0hNYVpDQWxkUQ?oc=5",
+       "source": "조선일보"
+      },
+      {
+       "title": "포즈 취하는 '다 이루어질지니' 출연진 - 연합뉴스",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CN1hJaHNqSFYzbzlfSDVJZEJvVWRNYkp0TTdPUEtjd0ZmWGY4cTh0S3VOLXZrNFdyM1Z5NHRabGhtRW5SNzlldDBSR0hLX3NONnRwMjMtOGJFQkXSAWBBVV95cUxOYm9pRGVISnM3ZlAwcmFUTG1ka0YzZkVnQ1plemEtTlFTZVhBMkllMXkwcDZ2M1pPNE94MzgwUl9RTmNwdFF6U2VPQkdhUnVGSFZWUDZKeGgwR3BWbjNrQXo?oc=5",
+       "source": "연합뉴스"
+      },
+      {
+       "title": "'다 이루어질지니' 포스터는 충격이었는데..김우빈x수지 투샷 어땠나 - 조선일보",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdkxPRDNSLVBzQjdsZVc0cW50VEZBb3hFVUloWDJoaEVRbDZHcTdtUWFaX01WanJNSGo4UUFxSXQ4OUR3LUlJTFQ2TzZ0bExMYzR5ZTlFbkMxdzVaUWM1bkNORk9pcTNoQWxzaDdGck16dFVqYWNfaUppejkzT2RZRnhuNFc4R1pJalBPdTFqUQ?oc=5",
+       "source": "조선일보"
+      }
+     ],
+     "auto": true
+    },
+    {
+     "date": "2025-10-10",
+     "title": "‘다 이루어질지니’ 김은숙 작가 “인간의 …",
+     "summary": "이날 관련 보도 16건. 대표 기사: ‘다 이루어질지니’ 김은숙 작가 “인간의 선한 본성 다루고 싶었다” - JTBC",
+     "source": "JTBC",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ISi01elB6MkE5T3hTWUlDQk96SWxDdG51MWpXWHhBX2c2RUZaMW9BOE94enVYWUVKaTdNZXlGV0FBTFJaSE1EYzViZFNnUHFfZTItbA?oc=5",
+     "related": [
+      {
+       "title": "‘다 이루어질지니’ 김은숙 작가 “인간의 선한 본성 다루고 싶었다” - JTBC",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ISi01elB6MkE5T3hTWUlDQk96SWxDdG51MWpXWHhBX2c2RUZaMW9BOE94enVYWUVKaTdNZXlGV0FBTFJaSE1EYzViZFNnUHFfZTItbA?oc=5",
+       "source": "JTBC"
+      },
+      {
+       "title": "[일문일답] 김은숙 작가 \"다 이루어질지니, 하고 싶었던 얘기는...\" - 디지털데일리",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE93UzBMSmZXWU5lU280Y3hYaXgycVptLWp1WHUtYl9IYlBDdHd2X09YYnZGOWpGRVBVOW1OQmdHQTNwTlo0LU82cDFWbWZlUjQ5V1MtWXZiRy1MWHA0UWllbTZaVWc?oc=5",
+       "source": "디지털데일리"
+      },
+      {
+       "title": "'다지니' 김은숙 작가 \"인간 선한 본성 이야기하고 싶었죠\" - 연합뉴스",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCLTV3SDB3NWhuOGhJazI5cTc0WDB0b0U0cUZSUkQyYzRlelhhNlZMMDZxSUZNaTM4bTVZVGlzcGRkYUdTWlM3dFZLUkR5c19qU3hUQUtQSTZMaVnSAWBBVV95cUxNSzVGNFRjZzZMQnRjSjJDMm56Nk14TTZELTEwTmstUS1LcERMWFJTME5hSXVCbjRfb2xMVktfZG1yUmQ5b1ZMTUVBNEQyVUIyTzZDMHFKcTluVFZBVUdtams?oc=5",
+       "source": "연합뉴스"
+      },
+      {
+       "title": "'다 이루어질지니' 김은숙 작가 \"인간의 본성에 대해 이야기하고 싶었다\" [일문일답] - 아이즈(ize)",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBqRFc5MUV1TFJySXlmdWoyYWxkQWE1UVVMUWRzWGQ5YzZtRVFzcG5EZnE5WDlYT24yaEJ1TVpvYlotNXpuMUwxaHdfZ1lIRWdlSkZ1RURxRTlqbUF5bFVjUllVVExZUQ?oc=5",
+       "source": "아이즈(ize)"
+      }
+     ],
+     "auto": true
+    },
+    {
+     "date": "2026-02-10",
+     "title": "'레이디 두아' 신혜선과 이준혁",
+     "summary": "이날 관련 보도 21건. 대표 기사: '레이디 두아' 신혜선과 이준혁 - 뉴스1",
+     "source": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1WNUJrQ0EwVVloQkpHcVViUHZOcEFwRkllYXBlYk9FYk16bG41LUdEcFMyTUZIZjBvaFREX0QtcGZDM1lJZW1uNkZ6dw?oc=5",
+     "related": [
+      {
+       "title": "'레이디 두아' 찍으며 신혜선과 이준혁이 세운 구체적인 재회 계획 - 엘르 코리아 │ ELLE KOREA",
+       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ISnQ4UzVqMlpSVEozX1ZTM2lIcFlYTm1aM095V25EUFJwZzd1d1pvTm44dS1mOFVwVVMtMmpYaTNEM2tZTV9zTzFhOElneGM?oc=5",
+       "source": "엘르 코리아 │ ELLE KOREA"
+      },
+      {
+       "title": "'레이디 두아' 신혜선·이준혁, 8년 만의 재회…\"확실한 신뢰 있었다\" - 매일일보",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5saFpVSzFwNXI0REZUczNfZ3FhbUh3T080UEhQeEc3SGNfbGFkZWg5c3pGX3lYUU40YkxtMVZYeVlqZUF2TzYydWtCaTgtNUFUZWUwWjY5aFR1aTdKQ09tMzg1TU4?oc=5",
+       "source": "매일일보"
+      },
+      {
+       "title": "“고통과 맞물렸던 ‘레이디 두아’”…이준혁, 흥행 기운 모았다(종합) - JTBC",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9kekxGRENOaW5zbU5mTHJNNUxrZmJIV0JOOHRxdVRTUXhoYzdDU0NOVEJhNDlSNXBBT0lUZ0hnS3JaZlU2X0paMGtxbXhPeF9tYkhGXw?oc=5",
+       "source": "JTBC"
+      },
+      {
+       "title": "'레이디 두아' 신혜선 \"사라킴 다양한 정체성, 어려워서 선택 고민돼\" - 조선일보",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNS0gzMEh2T1pWeGJLcTRXcm5QUjlNUHNBZ2dMZ2RCdG41MnNPS3hGWTRId2xMOFZXWF9hWW04TWJLRmEwVkVIQUxvVHRCdlRYNVAwa3dVdnJsOFFWcG5lb1ZJRXBNY3dsN3RGcFJXeHktUU96bTNhdXY2M3NKZUVWeFppVk1DVVQ2dU51U0Nadw?oc=5",
+       "source": "조선일보"
+      },
+      {
+       "title": "[Y현장] '레이디 두아' 신혜선·이준혁, 재회 소감…\"서로 의지, 또 만나고파\" - YTN",
+       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBYdzJmeG8tN3h2ZW0xT2xWTkZuRGxQQjdVcTlUVndRNFBYYk5teWtYNEtlQ3hMRjJVRlpDaGZjbXV6aUpQUGJaVm0xSDFBanBWcEc3X2FPMXNSVDlsd3c?oc=5",
+       "source": "YTN"
+      }
+     ],
+     "auto": true
+    },
+    {
+     "date": "2026-02-25",
+     "title": "‘레이디 두아’, 넷플릭스 글로벌 비영어 …",
+     "summary": "이날 관련 보도 15건. 대표 기사: ‘레이디 두아’, 넷플릭스 글로벌 비영어 1위 - JTBC",
+     "source": "JTBC",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE52YlEwYVktM0h2MHJaeERWTDZDXzhWZXBMZ0RLeUNVV3pXQUpMMTU4aWpYSmY5SzFhMkVEdm4teW5uemRUVDNhSnJtOFdyamVhQjBBZw?oc=5",
+     "related": [
+      {
+       "title": "한국 스릴러 시리즈 '레이디 두아', 넷플릭스 비영어 쇼 주간 1위 - YTN",
+       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9TRVJiNXRoNWhJRm54aE9uOHMtTEU2X1FiUXZGU2M3ZUlpVkpWS1J1THpFM1JIMUl5OHc5MkE3WWlvNE9wSHlPYlhrb003U2k5dGlSVnUtMUdWMUZFQVE?oc=5",
+       "source": "YTN"
+      },
+      {
+       "title": "글로벌 1위 찍은 신혜선 '레이디 두아' 인기 비결 - 한국경제",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9nODdHaG9ESUNZZjFDR0ZTR0dPSFJCSDVDc1NtYU4zSUtQWGllb0FsaDhhUFR5SDJiNkx0ZTkwd0tZbzFsQWNJREt0aWVVUlNBRDFfV2ROcm54QQ?oc=5",
+       "source": "한국경제"
+      },
+      {
+       "title": "[공식] \"신혜선 연기 미쳤다\" 소리에..'레이디 두아', 넷플릭스 글로벌 비영어 1위 - 조선일보",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNend4dmZCbVFjVWNKZGhUaXdEeGdUaG4wTXlWcjF1MmphcU82QlBsSzJYeFFxLTJiXy1ZR05EU2pGLUUzdENVN2dxM2FQSEVTWURYZ29aNzZYUzAxRkNXb2ZMN3kxcExuZVdSTVk0SC05RlZGR29KOFRkLTJSQ3VpSm1FdUprMS1yWUh5RERadw?oc=5",
+       "source": "조선일보"
+      },
+      {
+       "title": "신혜선의 '레이디 두아' 넷플릭스 비영어 1위·'파반느'도 7위 - 노컷뉴스",
+       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5WjJKOVpLTi1GNDdnUnZWbGdZTC1nVHpiNXMtT0xpdXN3bE1HZjlJVGphYkg1cmU2V1M1OTdaWWhzRHVzUFpRbU1oTlRCZ0tndmc?oc=5",
+       "source": "노컷뉴스"
+      },
+      {
+       "title": "신혜선 첫 넷플릭스 '레이디두아' 새 인생작…글로벌·화제성 1위 [N이슈] - 세계일보",
+       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE43eW51aUplTWxaVjBSRVUtUXhYNjJldi1Ta1ZoeXh6YTFOc2s3dGZIdkZXcFg2dTFPeHZqd0FmSWlKLVNXSGtOUm96LXFlTF9weGVORFZlUEvSAVRBVV95cUxQWjNlY1B4amU0R2hVb1VBcmJwaXpCUWpqb3cxOUIxTWV6MTA4RnpTOGpuSzZOSldRVlE3dUJzOWFFcXFwc3IxMlBQN05LRngydWlYRHA?oc=5",
+       "source": "세계일보"
+      }
+     ],
+     "auto": true
+    },
+    {
+     "date": "2026-04-29",
+     "title": "'원더풀스' 박은빈·차은우·최대훈·임성재,…",
+     "summary": "이날 관련 보도 15건. 대표 기사: '원더풀스' 박은빈·차은우·최대훈·임성재, 초능력 4인방 스틸 공개 - 더팩트",
+     "source": "더팩트",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1jMmM0RzlaRi1KQzM4Q294NFp1NHZxa3JlVWdlMVcxanQtTUc5WW53VWU1VHU2UURZOEdrcXltYVJOZk0zQ0lCZzJSMmgyNmsxZm5wb1NSVk5wTzdi0gFXQVVfeXFMTnhlT1JpS1lVc0doc0pPdVd5eTlqMS1Yd1IwVmFUNFF5aEdTVUxkODBETi1tUnh6UUhLaVpSYklQTUlhQUZmZjNBOWk1OEFSQWQtMXJwZmhr?oc=5",
+     "related": [
+      {
+       "title": "‘원더풀스’ 박은빈→차은우 초능력 뭐길래 - 스타투데이 - 매일경제",
+       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBWMmlwNWhkSHlpdGhYcjBQWnFzanNiMDZseEVpZUROUGxMR2ViRlVxV3FIWTFoc2w0cVpEcVhudm50QUJ4cjJEUHZlZm1IdGsydFJkZ05sZkk?oc=5",
+       "source": "매일경제"
+      },
+      {
+       "title": "박은빈·차은우, 첫 호흡 '원더풀스'에 쏠린 기대 - 조선일보",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZjUzNjhFbGFPTElxM0o1T0dEVi12Z1RNZEVQUHZNaFpXWER5eEUweGRCeEhBZTlGaTh4Q3ptZTJRbG5RMERNVWVYYkl4ZnR1b2RnWDJxRVhobmMzbjBVV3RNVm1Mem1TNzVBWUNMdkgtNkpDaTJZekpWaC1VMEUwN1VYLXVhNGVfakZWSnFjQQ?oc=5",
+       "source": "조선일보"
+      },
+      {
+       "title": "순간이동 박은빈→염력 차은우, ‘원더풀스’ 초능력 4인방 스틸 공개 - 스포츠경향",
+       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5vVGtRV204N3E3UFF4X3lkblRjZ3liRVZZMWpiMDhwM19RaVJwc091QzdGcG00QmNJM0pLajJvM3N0M29WQzEta1lGSGNwQXhZbUpUX21aU2tLbnhzZ1HSAWNBVV95cUxQOW1iWGlZemg3MXRUc0swdFFHenJ4ZlEtbm5GaGI5c1RmM1lkb0lrU1NrZkVSbF9QMUt2LUxBZHR1YktySmdWRWlWRjAyY0FXS3hCa002ZG94RDhKRnA4Mjdzb1U?oc=5",
+       "source": "스포츠경향"
+      },
+      {
+       "title": "넷플릭스 ‘원더풀스’, 해성시 4인방 캐릭터 스틸 공개 - 뉴스플릭스",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLVzNUVGt5bWh5THFETmVvSy1vMENIaVFFV3lDV1NHdkxWNUpQS3ExazNfNE9FcG1zR3hLVmJYeHhYU0Q0eHhLSGNJWmt1OHJVQUVqX0tGaDBBckI4XzFsbmE0NUFaNF9maExvSQ?oc=5",
+       "source": "뉴스플릭스"
+      },
+      {
+       "title": "'원더풀스', 박은빈·차은우·최대훈·임성재 캐릭터 스틸 공개 - SR타임스",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UQXgxS2R3RHRhTVlaNWRUcmhYR0tadVNhT3pBMmJfcGRJOFY3a1hYWlNwdTZMUmxMWmNkSnFNS0pXM25MOHh3NjRLbHltTTFRNW9LTUhGQXNMaGJuNzI5aHgxMDNneHPSAWtBVV95cUxQbHVnWUNRbnFtS08wY0xnaXJBdTBzOEV3ZUZUWWlWTkFpdWoxTC16Q2xxaHE4NWF3a2g1RkFRR3R4aGoxMG5FZnJHRFZrWXNFRjUwVFgwQ1N1TTJKUi1aNjZQSHJac1p1T3NNOA?oc=5",
+       "source": "SR타임스"
+      }
+     ],
+     "auto": true
+    },
+    {
+     "date": "2026-05-12",
+     "title": "'원더풀스' 감독 \"차은우 200억 탈세 …",
+     "summary": "이날 관련 보도 15건. 대표 기사: '원더풀스' 감독 \"차은우 200억 탈세 논란 기사로 접해..통편집 안해\" - 조선일보",
+     "source": "조선일보",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOW4tM29DREhBV282R0R3YUlYZjZsV1JLUjlhQ3JpU015NzE5QXZyWEJXbkxRS2RwU0tCN3FuNGNTT3ZtTEhHNzdQRWt5bXoxTEN0MHFwcTFlNFBUNzZuX3ZWQ0w5MWJXWkVmRmVqRWlobkxnLVc3Mk05dElsbXlfT3p2eHVLS3BPblJhREYyUQ?oc=5",
+     "related": [
+      {
+       "title": "[SC현장] \"차은우 논란 영향無\"…'원더풀스' 박은빈X'우영우' 감독 뭉친 히어로물 날아오를까(종합) - 조선일보",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQN3ItTFBscmpob0dLRFFaWjk2US10QTNNNm9VWndYZmtzOElmR2tIbzVLc29IS0pWbGdiYktHNHlWdFJPWGV5WnN3aVFwd1VZUmhTVnJfeFhubS11LXY1S2tUbDhybHlrbUpCVm5UVkZsMFBwNkNkdDZXRW9hSGtwcm5ZNklIdGhZNUtWSmd2aw?oc=5",
+       "source": "조선일보"
+      },
+      {
+       "title": "[Y현장] '원더풀스' 감독 \"차은우 탈세 논란, 기사로 접해…구체적 언급 어렵다\" - YTN",
+       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA5MkExWFBJLUZ1OFZPRlBJdTNrVkdBYmNFTkxhRmNabWQwQnhNN3lwdks2dHRsd2ZUSUd5UmVkeW1QZWd3U1VET1NPM01ZenpzX2h0TlhfTHNZaG1LSlE?oc=5",
+       "source": "YTN"
+      },
+      {
+       "title": "'원더풀스' 감독 \"차은우 편집 無 완성도 최우선으로 놓고\" - 한국경제",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zWmhsVUQtXzV2cXk3eFBUNFNJNDNmeEpOS1lXVGxIblBGUlBmM2F3MGZqTG9DN0dORzZmeVM2UnhfaUM4UGdEbGRKeHNWUTRuWTRmOXZrNVNPQQ?oc=5",
+       "source": "한국경제"
+      },
+      {
+       "title": "\"연기에 만족\"..'원더풀스' 박은빈x감독, 차은우 200억 탈세 논란에 조심 또 조심 [종합] - 조선일보",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONXpjVnA3czU3ekFsZ2R4MGhhRzhCOEczSVBsMXJMSmVIWGJqSWFTTjdYaE1pQ0xkc3RqbEVpM2h0Ylo3XzYwSnpHTW1ycWJKMXVwbkYwUWJnNmhWaE5KbDVhbzRTYXRmanFja2RyNW83YWlGaGQxcFZQVjhKY2d0MjNEVGZXMk15NFMtTWR2WQ?oc=5",
+       "source": "조선일보"
+      },
+      {
+       "title": "'원더풀스' 감독 \"차은우 200억 탈세 논란 기사로 접해..통편집 안해\" - 조선일보",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOW4tM29DREhBV282R0R3YUlYZjZsV1JLUjlhQ3JpU015NzE5QXZyWEJXbkxRS2RwU0tCN3FuNGNTT3ZtTEhHNzdQRWt5bXoxTEN0MHFwcTFlNFBUNzZuX3ZWQ0w5MWJXWkVmRmVqRWlobkxnLVc3Mk05dElsbXlfT3p2eHVLS3BPblJhREYyUQ?oc=5",
+       "source": "조선일보"
+      }
+     ],
+     "auto": true
+    }
+   ],
+   "spike_notes": {
+    "2026-02-14": {
+     "signature": {
+      "type": "대중 화제형",
+      "why": [
+       "모바일·PC 함께 상승",
+       "전 연령 고르게 상승",
+       "주말",
+       "여성 상승이 더 큼"
+      ],
+      "mo": 50.33,
+      "pc": 41.51,
+      "male": 38.76,
+      "female": 58.15,
+      "age_cv": 0.14,
+      "weekday": "토",
+      "driver": "레이디두아"
+     },
+     "summary": "급등일 전후(−3~+1일) 뉴스·게시물 중 많이 언급된 주제입니다. 상관관계일 뿐 원인은 확정되지 않았습니다.",
+     "candidates": [
+      {
+       "title": "‘레이디 두아’ 신혜선, 얼굴이 몇개야 [줌인]",
+       "date": "2026-02-12",
+       "source": "일간스포츠 외 5건",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVWk5XOVJCRTk1OG1EaGlBRnVoWDBXdXR4S3pzUUZQeTNpUTdDRVRkVFBwVmVwdEY5dkl0em5Ndi1QRHhndEE5N1hXWndSUlB4amNOaGtfUm9rbms?oc=5",
+       "relevance": "중",
+       "kind": "뉴스·뉴스(대중 화제형 표적)"
+      },
+      {
+       "title": "‘확신의 라이징’ 김재원, ‘레이디 두아’로 존재감 입증",
+       "date": "2026-02-14",
+       "source": "JTBC 외 2건",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zRHpFbFVOOUYzQWwyYW1HYmk3dFQ0bmgzVXNWN2RzckdJeldpZElQajF4eDNhTzZjTE9lTGtzaVVmcjhYYXFnV1d1WVRDQ2lwbEN5TA?oc=5",
+       "relevance": "중",
+       "kind": "뉴스"
+      },
+      {
+       "title": "차은우 ‘원더풀스’ 5월 공개? 넷플릭스 “확정 NO”",
+       "date": "2026-02-11",
+       "source": "Daum 외 1건",
+       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBQb0tvTkFxZm1aUGxDWVRYV0tWTGtkX3loVHpMNUgxTmlSYmQtZjFqTDhKZmZ1X3dOWFlORnotUWtieWdfQWpWTWNDaEF5a28?oc=5",
+       "relevance": "약",
+       "kind": "뉴스"
+      },
+      {
+       "title": "배우 신현승, ‘레이디 두아’ 형사 현재현 役 출연",
+       "date": "2026-02-13",
+       "source": "스포츠경향 외 1건",
+       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE55ZlV2bm9waGc4N3k3M09BbTZES2I0S04zLWhmRmdwX3BGT2pUUUtSYWp1Z19HclVNY0RkNUVSSGxMdkd4OVhvS1lwSVI5QnhPYU5kQnczcGRHMzlYUlHSAWNBVV95cUxObU1PalQ1dmxRT1ZMWlNFZ0JfeWxYaDZkTUFjcVM4TkxUak1YWE42bE5FYTBQb3d6T0lBTlZvUEZ2cHZYSEtZOEFQU2xxZExEYVFweDlLYkRiOVk2VzFiU0NZSFE?oc=5",
+       "relevance": "약",
+       "kind": "뉴스·뉴스(대중 화제형 표적)"
+      }
+     ],
+     "auto": true
+    },
+    "2025-10-04": {
+     "signature": {
+      "type": "대중 화제형",
+      "why": [
+       "모바일·PC 함께 상승",
+       "전 연령 고르게 상승",
+       "주말",
+       "여성 상승이 더 큼"
+      ],
+      "mo": 41.82,
+      "pc": 35.84,
+      "male": 33.51,
+      "female": 46.74,
+      "age_cv": 0.13,
+      "weekday": "토",
+      "driver": "다이루어질지니"
+     },
+     "summary": "급등일 전후(−3~+1일) 뉴스·게시물 중 많이 언급된 주제입니다. 상관관계일 뿐 원인은 확정되지 않았습니다.",
+     "candidates": [
+      {
+       "title": "수지, ‘다 이루어질지니’ 포스터 논란에 쿨한 대응 “다 이유가 있겠지”",
+       "date": "2025-10-01",
+       "source": "조선일보 외 3건",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYlNvTXFvWmRsWUhjZHliaml5c2hVWHRCN3BaOXNBeERrckZHMnVvaGtMN0JVaURXRnNSX2dVWXN0TXkzQ015dF9QQVJjRlFBZm54NWlGQ3ZpdHE1RFRYZ01uN29KVF9fNk16elk4UDkwcXZzMGM2MHhMYUZpZmFweVNYaUNIYkZkNzJudURxaw?oc=5",
+       "relevance": "중",
+       "kind": "뉴스·뉴스(대중 화제형 표적)"
+      },
+      {
+       "title": "김우빈 밀고 수지 끌었다…‘다 이루어질지니’ 韓 네플릭스 1위",
+       "date": "2025-10-04",
+       "source": "문화일보 외 3건",
+       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0zZ2RsSGt2R19pdEF0c1dFYjk5RkVGNWt0TUYwcmtfRTJyUEUtV25La3V4eWU1WnBaUUphZ1gzaDYyaTMzdUtaMGNtci1GbFFq?oc=5",
+       "relevance": "중",
+       "kind": "뉴스·뉴스(대중 화제형 표적)"
+      },
+      {
+       "title": "\"홍보에 진심인 지니\"…김우빈, '다 이루어질지니' 위해 두 팔 걷었다",
+       "date": "2025-10-01",
+       "source": "조선일보 외 2건",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbmFxS0FMTlJXbXItY0xpdEE4QW1SYnNGSVVfSFFqemU1TllRTXU2cHNMLWVIZmZ3eEJ1QnhwUkNtbllMOF96czZMNFdBUjFFOG54YjNYNmE1bWRZYlFKY1JJMmRsWEFvcXhpLWJnM3hGLS1aMjZTODQwam9zUWRGdXk0T2hFRHNaSDBkRWNJcw?oc=5",
+       "relevance": "중",
+       "kind": "뉴스·뉴스(대중 화제형 표적)"
+      },
+      {
+       "title": "넷플릭스 ‘다 이루어질지니’에 숨겨진 또 다른 마법",
+       "date": "2025-10-02",
+       "source": "중앙일보 외 2건",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JV2IweV9SMmVVTkVQTlNqbC1nS3lkeUlrQU9vTVp6NHVaTkxSR2h0Qkoybm1wc1l3YWRhUWdGNXNycnR0UnQ2OGZqTFpBWFZoV1YzVUpB?oc=5",
+       "relevance": "중",
+       "kind": "뉴스·뉴스(대중 화제형 표적)"
+      }
+     ],
+     "auto": true
+    },
+    "2026-01-18": {
+     "signature": {
+      "type": "대중 화제형",
+      "why": [
+       "모바일·PC 함께 상승",
+       "전 연령 고르게 상승",
+       "주말",
+       "여성 상승이 더 큼"
+      ],
+      "mo": 27.49,
+      "pc": 21.95,
+      "male": 22.89,
+      "female": 30.09,
+      "age_cv": 0.16,
+      "weekday": "일",
+      "driver": "이사랑통역되나요"
+     },
+     "summary": "급등일 전후(−3~+1일) 뉴스·게시물 중 많이 언급된 주제입니다. 상관관계일 뿐 원인은 확정되지 않았습니다.",
+     "candidates": [
+      {
+       "title": "‘이사랑통역되나요’ 김선호, 오늘 공개",
+       "date": "2026-01-16",
+       "source": "bnt뉴스 외 2건",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9oNXBNN0hTcXhuY1RDWHNPR3o3OGJpYnJEYURuaV9NQkVFeXhNY1YwZlVRNWZZVVpjNDl4dWhUQjJOcm5PRHUydkcwYW9jUlFtTkdKa0ZGcTVmZkFldkg0X25jTWs?oc=5",
+       "relevance": "중",
+       "kind": "뉴스·뉴스(대중 화제형 표적)"
+      },
+      {
+       "title": "넷플릭스 대박 쳤다…공개 이틀 만에 1위 차지하더니 안방극장 올킬한 '…",
+       "date": "2026-01-18",
+       "source": "위키트리 외 1건",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBWRUdhV0xVSmJZWU1OSi1GMzlBdjhEVTNOcUlYNmRZQ0RBNGhKVjloMlRSdkJYMUx0TGEyRFV2VUk3S2VmUmZfdTlpVFRpMEh6SVkzbWNR?oc=5",
+       "relevance": "약",
+       "kind": "뉴스(대중 화제형 표적)"
+      },
+      {
+       "title": "신혜선·이준혁 또 만났다... 넷플릭스 '레이디 두아' 티저 공개",
+       "date": "2026-01-16",
+       "source": "금강일보",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE12bzlEZWNxUnFianpTRjVCNzFFYmUxTWxHXzM2Z3BLQzVUUmoyVlM3OWN6WkhpU0FIUjF1OHBnWGRscDNMWlFCR2gxRUxPbmpFV2pfSjNFTnl2NDNhVVNkT0xjOG9NQ1ZFS1E?oc=5",
+       "relevance": "약",
+       "kind": "뉴스"
+      },
+      {
+       "title": "이사랑 통역되나요?: 완벽한 행복은 없어!",
+       "date": "2026-01-18",
+       "source": "브런치",
+       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9Ka3ZZS1lQRUxCd1hKbXQ3R0NGbFVPNUlEWjlkcUdmWXFpVzFUdjJ3WTdJYmtfY3VpcS00SVMxYU4zVlFGUXh6d3AxNU4?oc=5",
+       "relevance": "약",
+       "kind": "뉴스"
+      }
+     ],
+     "auto": true
+    },
+    "2025-12-07": {
+     "signature": {
+      "type": "대중 화제형",
+      "why": [
+       "모바일·PC 함께 상승",
+       "전 연령 고르게 상승",
+       "주말"
+      ],
+      "mo": 30.7,
+      "pc": 28.78,
+      "male": 28.51,
+      "female": 32.01,
+      "age_cv": 0.11,
+      "weekday": "일",
+      "driver": "자백의대가"
+     },
+     "summary": "급등일 전후(−3~+1일) 뉴스·게시물 중 많이 언급된 주제입니다. 상관관계일 뿐 원인은 확정되지 않았습니다.",
+     "candidates": [
+      {
+       "title": "전도연·김고은 주연 '자백의 대가'",
+       "date": "2025-12-05",
+       "source": "MBC 뉴스 외 1건",
+       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBNd2tJdnRXTURNNk9LaHNpTG4tMUZpbURsei1xUmhEdGZUemlqaXdDS1Fzbk1RcTNHWWdoaTlfR21DbUhJZGlTeUF3cjZPLW5OblIzMDN3OVBaU0sxWWRrQjQtSVM2Q0p1SldLNXpuNzFwYmRDS2MyTkxn0gF6QVVfeXFMUFI5eWluWG54bjNsMDA0UzhrRjJyQTFRd0hZQkZ0RWF5YWlNYnA5TVRtamtfNHlvVEs1VmtpYmV1ZWV2VkRfeTZfc2RhdTQtY1UxQTNWdGV1NnN0SXZhYkVfYjRrbm8ySTQtMEZZU0hHT3kzTVMzVTRBOHc?oc=5",
+       "relevance": "약",
+       "kind": "뉴스(대중 화제형 표적)"
+      },
+      {
+       "title": "신민아, 결혼 다 이루어질지니~",
+       "date": "2025-12-04",
+       "source": "파이낸셜포스트",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9fODYyeUNxWUJ1TzlJU0RkUlVpLUtoRHRSa1Vob0hyUjlKYkhpMmwxSFNYZ3B5OHNoYWFiZE1POE4xRHBjR3Zod1pwSDF2YXIySnNrZmZ1cDdpTkZ0TFhmbERySm51bS0zTThQMV9LQ3dWZmx4?oc=5",
+       "relevance": "약",
+       "kind": "뉴스"
+      },
+      {
+       "title": "21.7% '사랑의 불시착' 신화 이을까…드디어 오늘 공개되는 넷플릭스…",
+       "date": "2025-12-05",
+       "source": "위키트리",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2R1dLMjdlV1Q2eEl4ZHR4UEFGdXFuNXkxWndJMnVTaW94LWdoRGIzdEdBMEdrYm5WSXE3bXFJMWUwMEF1ekJIU0NOcmZ6Z3B4MUI5Wkl3?oc=5",
+       "relevance": "약",
+       "kind": "뉴스(대중 화제형 표적)"
+      }
+     ],
+     "auto": true
+    },
+    "2025-12-20": {
+     "signature": {
+      "type": "대중 화제형",
+      "why": [
+       "모바일·PC 함께 상승",
+       "전 연령 고르게 상승",
+       "주말"
+      ],
+      "mo": 54.47,
+      "pc": 62.77,
+      "male": 53.96,
+      "female": 65.73,
+      "age_cv": 0.06,
+      "weekday": "토",
+      "driver": "대홍수"
+     },
+     "summary": "급등일 전후(−3~+1일) 뉴스·게시물 중 많이 언급된 주제입니다. 상관관계일 뿐 원인은 확정되지 않았습니다.",
+     "candidates": [
+      {
+       "title": "‘넷플릭스 공무원’ 또 터졌다…공개 직후 글로벌 1위 찍은 ‘한국 영화’",
+       "date": "2025-12-21",
+       "source": "TWIG 외 3건",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYTd1YmZYRnZyQV80Mm1qUnZWUG5MUW0tYkpMMk1TajNEVHF3LWFuTmFvOGUtSTRQdWJGM0s4dHdFY2dESEdYSFFyaHBGX1c5VVM2SkNiaVFzWXZ3ZnlDWWw1NmVxclpWaXRFX1k5MkFwMUtCUktTbEsxZEpFQXJENGZkank?oc=5",
+       "relevance": "중",
+       "kind": "뉴스(대중 화제형 표적)"
+      },
+      {
+       "title": "카카오프렌즈, 연말 맞아 넷플릭스 글로벌 히트작과 협업 진행",
+       "date": "2025-12-18",
+       "source": "카카오",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE56NDREbFNUUXljTlhwaVV4bnBXb3B4dy1nNmdJSUx1WTl0cmJVcG01MGVTNHV6SzlUaVhkNjlqQlBFNVJQdEt5WUI1UUdjVGZxYThaTU53?oc=5",
+       "relevance": "약",
+       "kind": "뉴스"
+      },
+      {
+       "title": "배우 김우빈·신민아 오늘 결혼식…소외계층에 3억원 기부",
+       "date": "2025-12-20",
+       "source": "연합뉴스",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE10ZXI2STNTSnJhaFYzQUgzaXBsTU5WODZhZUhqUFMwLTJFUC1GVktmSVFxWTNsWVlXZ2pJZXhMM2VtVDVBVDZnaGpxeEp5SENnMEdEeXV4d29nVzjSAWBBVV95cUxOaGhOYXkzeVBJNTREYWY0TWlyWXJRMDBCOXc3a2lqX0NyYmFPdnVMWFpjYnBkVHdoWHFkN0lRM05Lal9QdDRpWkZvaUw3bVZiVFhaajdONHBhVjBsd2lES1g?oc=5",
+       "relevance": "약",
+       "kind": "뉴스"
+      },
+      {
+       "title": "영화 재밌게 본 사람 찾아요!!",
+       "date": "2025-12-21",
+       "source": "브런치",
+       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BM0xaRmN2TVozcnEtS0JnZFZhUGtZcm5xQXR2RnoyX0hIaW54OWdDOE8xOExMTFoyb09WN2xNZ09BUDdadnNHcDFZOUJxdjFFb2c?oc=5",
+       "relevance": "약",
+       "kind": "뉴스(대중 화제형 표적)"
+      }
+     ],
+     "auto": true
+    },
+    "2026-03-07": {
+     "signature": {
+      "type": "대중 화제형",
+      "why": [
+       "모바일·PC 함께 상승",
+       "전 연령 고르게 상승",
+       "주말"
+      ],
+      "mo": 2.36,
+      "pc": 2.53,
+      "male": 2.13,
+      "female": 2.53,
+      "age_cv": 0.04,
+      "weekday": "토",
+      "driver": "월간남친"
+     },
+     "summary": "급등일 전후(−3~+1일) 뉴스·게시물 중 많이 언급된 주제입니다. 상관관계일 뿐 원인은 확정되지 않았습니다.",
+     "candidates": [
+      {
+       "title": "넷플릭스 '레이디 두아' 2주 연속 비영어 쇼 글로벌 1위",
+       "date": "2026-03-04",
+       "source": "연합뉴스 외 13건",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hRUUwT0ZrQmozYm4yN2l0R01tZUlVU2F4VHVySEFpTFE0ZUxCcXgtWmNoQjBYYnA1eXhkVlNxcU1zbVdCOUdBeFdQd2ZPdVZpUFdRQVMtWXJsV0nSAWBBVV95cUxOckZQV1RoZnUtRHQ2cS0wS2lJX2NISk1URmlDMjIzSi1YT3FYeHltcnZGYVZLZ0k1bHFReGJFY3VfOHIzVl9OSm5EOW52OWtvcmtRTWZtNUhlQTJkMlVEOEY?oc=5",
+       "relevance": "중",
+       "kind": "뉴스"
+      },
+      {
+       "title": "\"작품의 힘 실감했다\"…박보경, '레이디 두아'의 보석 (일문일답)",
+       "date": "2026-03-04",
+       "source": "디스패치 외 3건",
+       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE41REZnQUhUaVZqLVF2T0dlNThLRGFmSkRRMzc2MWpYYnY0cVlmbE9QekppLWtnT1FZV0pIdlpkd0tnaXc4N1VtUERn?oc=5",
+       "relevance": "중",
+       "kind": "뉴스"
+      },
+      {
+       "title": "'미쓰홍' 박신혜, '레이디 두아' 신혜선 제치고 화제성 1위 재탈환 …",
+       "date": "2026-03-04",
+       "source": "머니투데이 외 1건",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ELUJvSkYtanZfWGFIaXdzRW5FVWdoVFZET1Jub0NGNFBVSkx3d09fZVFhZS1ubXZLTEZZRVNfQXNlUE5RQjRvVGlZbXE5bVpkdVBpajhoWGlBVU8tTm9PS01HSmd5Q1VBSjNjc3pZN2FEUXfSAXhBVV95cUxPbjFBT1BIZlpYa1Y2Q1N0NDdNclR4TTFDQlZpTTNrNmtUMWtxRGY1dllEWnVFUUU4Q1JIdjh3LWJMX0xRcGxFRjh0cFhyN1RSZXRpdUFqanFyOUpEUnhBNUl4UUl6WXNHZjFycjFNQkVMX1gyVXJRYy0?oc=5",
+       "relevance": "약",
+       "kind": "뉴스"
+      },
+      {
+       "title": "‘노력’도 없고 ‘재능’도 없는 ‘월간남친’ 지수의 ‘발연기’",
+       "date": "2026-03-07",
+       "source": "스포츠경향 외 1건",
+       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmNmRKMndUY1IwcDZmSjNVOWRKeElrU3VPb3BRWGQzaTNER1ZVUnRJTjg1VGtVR2locS1WcG9pRWJJckViQlNNOXVCNzRnQ1BDRm5fNmY2dTh4dzhlRHfSAWNBVV95cUxNYXZ2aFhvWkRmVkVlR1ZWbWNsU241MzVyOTJpcVNaOFM1WGhyWDdzcXduVlVld3pNOG5OMUNNMjRaay1EQXNneHZOX0ZWTEpaZzFhNUI4Wm1UVGVHWTZxbzJ1UXM?oc=5",
+       "relevance": "약",
+       "kind": "뉴스(대중 화제형 표적)"
+      }
+     ],
+     "auto": true
+    },
+    "2026-05-17": {
+     "signature": {
+      "type": "대중 화제형",
+      "why": [
+       "모바일·PC 함께 상승",
+       "전 연령 고르게 상승",
+       "주말",
+       "여성 상승이 더 큼"
+      ],
+      "mo": 29.21,
+      "pc": 22.92,
+      "male": 25.01,
+      "female": 32.35,
+      "age_cv": 0.17,
+      "weekday": "일",
+      "driver": "원더풀스"
+     },
+     "summary": "급등일 전후(−3~+1일) 뉴스·게시물 중 많이 언급된 주제입니다. 상관관계일 뿐 원인은 확정되지 않았습니다.",
+     "candidates": [
+      {
+       "title": "'원더풀스' 감독 \"차은우 탈세 논란, 곤혹스럽지 않다고 하면 거짓말\"…",
+       "date": "2026-05-15",
+       "source": "이데일리 외 9건",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOFEtdDFSNEg2Z0RpZGFWTF9zNDhEaUo1REkxMDBXakwyd1p2QTlBMkpjbDN5bHRNYVRMYklfOGJiSUtmZ2thdzV2OEVIbXlSUGh6V3FWTWhoMFNrUzlISG56MXlpWDY1Um9GSndjb1FQNmF1bnY0azlIaE4tNnNrZw?oc=5",
+       "relevance": "중",
+       "kind": "뉴스·뉴스(대중 화제형 표적)"
+      },
+      {
+       "title": "유인식 감독 \"'원더풀스', 어린 시절 로망 담았죠\"",
+       "date": "2026-05-16",
+       "source": "뉴시스 외 2건",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HbVpCQjZCTjFfM2pZc0EwdGlZVndHcC0wYjJMNTljaDAybnpLUzlTNE1SU3FtaHAtX1dQel81VnpIQ1diT3NUbFRBbnQ4N01mM0JUTGJHLXB5clVWYWJBOdIBeEFVX3lxTE4wbGw0WF9XQ09IUkJ0cjFCdmZ5SFJCODB4YXFBbGlkR1NiY3lIalZBRXVYQ3dCZ085S0VvRlNqbEdlSkItUlZJSmJlMjFIdXBEWEpfYXlVVDFSR2wxQzdoSG85bVljZHJwaGF1WFVEeFhLVlpJNmI1WQ?oc=5",
+       "relevance": "중",
+       "kind": "뉴스·뉴스(대중 화제형 표적)"
+      },
+      {
+       "title": "박은빈, 이번엔 초능력 코믹이다…'원더풀스'서 파격 변신",
+       "date": "2026-05-14",
+       "source": "뉴스핌 외 1건",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBZcVJnXzZISVFSRXlqY2tfSEZVOUMtOWNqTEVnVnJITEF5YUZ4aWdiTzNzOTRIdWFXVFQzVGdsMF9PY2dJM0xqNUNlREJycG1hZEFWX2dRb0JWbFIx?oc=5",
+       "relevance": "약",
+       "kind": "뉴스·뉴스(대중 화제형 표적)"
+      },
+      {
+       "title": "\"완성도 최우선\" '원더풀스', 차은우 논란 여파 속 공개…흥행 시험대…",
+       "date": "2026-05-15",
+       "source": "뉴스1 외 1건",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1vcEdoc2dzanFDcmZLVC1paTZmRGUtMngxd0ZlM1pXUzJ3QkxLTEhnbWltRjFuLXVSWWhiZmlPc1hmT0h0M3NJNlE4bnNRU1BIZjI5WHdEc09qcTY4MnFtZQ?oc=5",
+       "relevance": "약",
+       "kind": "뉴스·뉴스(대중 화제형 표적)"
+      }
+     ],
+     "auto": true
+    },
+    "2025-08-24": {
+     "signature": {
+      "type": "대중 화제형",
+      "why": [
+       "모바일·PC 함께 상승",
+       "전 연령 고르게 상승",
+       "주말"
+      ],
+      "mo": 25.48,
+      "pc": 23.54,
+      "male": 25.73,
+      "female": 25.65,
+      "age_cv": 0.19,
+      "weekday": "일",
+      "driver": "애마"
+     },
+     "summary": "급등일 전후(−3~+1일) 뉴스·게시물 중 많이 언급된 주제입니다. 상관관계일 뿐 원인은 확정되지 않았습니다.",
+     "candidates": [
+      {
+       "title": "김우빈·수지의 '다 이루어질지니' 10월 공개",
+       "date": "2025-08-21",
+       "source": "연합뉴스 외 2건",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1FdXlncVNzd0NOTFhBM3RmbUUtSHNlOG1SbzNyQTVpdUpEdkdTTUxmUEwzeEdod1A4VzJwcm1ucmdJQ1hqdV9seTFHczBQMlVPYkZ0ajV4ZmJSR3fSAWBBVV95cUxNRnBCN3Vlcl9oQThuQlVrNE53UTY1S2VqNlRDa3owVVRHTWdxX25JeDhGNVluZmszZXI4QjJfRG4xWWI2LUpFMWtXbVNNS0JOTFRudmxscE9XY19QUXZaT2M?oc=5",
+       "relevance": "중",
+       "kind": "뉴스"
+      },
+      {
+       "title": "“웃어?”...‘달까지 가자’→‘다 이루어질지니’ 문화 상대성에 부딪친…",
+       "date": "2025-08-21",
+       "source": "매일경제",
+       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1qOXRIZHNCb1ItakxZWWFYYU1XbWdITlQ3SkZvSEdCQmNIQ3dMcUhSUVFobnRLaXlUMDdqMzRQSkt2ZXVETDNyZmtxR0hRejI1U0Z6NVNzSQ?oc=5",
+       "relevance": "약",
+       "kind": "뉴스"
+      },
+      {
+       "title": "'다 이루어질지니', 김우빈 캐릭터 설정 논란 \"이슬람권 존중 無\" v…",
+       "date": "2025-08-21",
+       "source": "엑스포츠뉴스",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVQ0dUNFBqOHVXc3Q0c3F5VHNPMF9EZ1p0Qm5OTU5VNXpIVE1pX2VlaGtQSktPNUswQktFZU9TUjJLQldqdGprTmlyVEdVSC1pbi1IZA?oc=5",
+       "relevance": "약",
+       "kind": "뉴스"
+      },
+      {
+       "title": "'달까지 가자'→'다 이루어질지니', 연달아 문화적 감수성 논란…글로벌…",
+       "date": "2025-08-22",
+       "source": "www.xportsnews.com",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5LajN4V1VMV2pmUnpYUnBWa0RqOVprQ3pFZTBvZnpXeGt3aGN0R2RkMFBFUEQzck5jZlNvMmhscW1UbnJ3WTlRVzAzbzZPVWN0MGNNaQ?oc=5",
+       "relevance": "약",
+       "kind": "뉴스"
+      }
+     ],
+     "auto": true
+    }
+   }
+  },
+  {
    "job_id": "2c4d3923-dadd-4393-beb9-2e448dece88a",
    "collected_from": "2026-11-06T01:21:44.853Z",
    "keywords": [

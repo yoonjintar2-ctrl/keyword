@@ -3,6 +3,618 @@
  "note": "보조 지표·이슈 데이터. keywords 중 하나라도 현재 분석 키워드와 겹치고 날짜가 맞을 때만 표시.",
  "analyses": [
   {
+   "job_id": "9f715e59-e582-4f13-a289-7ab015415858",
+   "collected_from": "2026-12-14T07:39:36.512Z",
+   "keywords": [
+    "뚜레쥬르",
+    "뚜레쥬르케이크",
+    "뚜레쥬르할인",
+    "뚜레쥬르크리스마스케이크",
+    "뚜레쥬르초코케이크"
+   ],
+   "start_date": "2025-12-14",
+   "end_date": "2026-12-13",
+   "collected_at": "2026-12-14T08:44:34.531Z",
+   "auto": true,
+   "sources": [
+    "구글 뉴스"
+   ],
+   "search_terms": [
+    "뚜레쥬르",
+    "뚜레쥬르케이크",
+    "뚜레쥬르할인",
+    "뚜레쥬르크리스마스케이크"
+   ],
+   "notes": [
+    "네이버 검색 API 키 없음 — 블로그 발화량·화제글 미수집"
+   ],
+   "aux": [],
+   "issues": [
+    {
+     "date": "2026-02-26",
+     "title": "파리바게뜨·뚜레쥬르, 빵 가격 내린다… ‘…",
+     "summary": "이날 관련 보도 20건. 대표 기사: 파리바게뜨·뚜레쥬르, 빵 가격 내린다… ‘왜’ - 시사위크",
+     "source": "시사위크",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5HUk1QbEFTWTdXTjhtdHZ5T1RPbExWSWpXcXQ2OEdQbjJ4clBTbWpQY1lYUHdYclNvMDFRWEcyTElDcE4zQ0tZTG4wZzNlVmgyYkktZ1VkU2FJUTBfX3hvd2VGRllTTWphWjRv0gFvQVVfeXFMTTBhcmFYRFhldUVPRlh1TTZTMGtaUUdWOWRJV2h6SU1COUpWcGlHREpULWwzZ0FqaTFKRktlZnFrdDFrVkFSamI2WVUyZ3pjX1dPcnRLaTR4cEVmbmprZ1hESm1nUEdOV21raC02VlRJ?oc=5",
+     "related": [
+      {
+       "title": "파리바게뜨·뚜레쥬르, 빵·케이크 가격 인하 - MBC 뉴스",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAyYzdDYjZ0bDZHMzBEU1pwN2RfOTBSWjdvWF9UTW9iaUhMZDFvNU5qaU82SHpVVWc4cEZpUFhTc3lYTUw3aGN1T1ZFcFNTLVlCWkRMbHVXYmw5a1I5ZlJDc283ZmZQRzhDM0lSbHJlcV83SlBE0gF0QVVfeXFMTWJsc2JFODNpbHBtWUt0cjkybXJnd2dkRUVYRXkwTVY4WlJUc3JHN0NCRTlYS1RNai12bXVwR3ZZaFhoMDFMZjRaWlZVNkZIR2V6eVZWT2hoRzBER1hLMWlSc21taENxLWVKRjdpZzRwelM2VmM?oc=5",
+       "source": "MBC 뉴스"
+      },
+      {
+       "title": "파리바게뜨·뚜레쥬르, 빵·케이크 가격 내린다(종합2보) - 연합뉴스",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wY19GWHZoTHFvcmliN2xyQ2VRUV9kTDdOQy05eGI4LXVUYUNvTjhWV1hsaGFobkNad2FkbkE0QWstbUNiVGs3dnBXb2FmNEd2bjlDU2ZBZmhyX1nSAWBBVV95cUxOVzdrOUNkS1p6VUpUeTBNZ0NtbUwtT0pJSVhFYnJCMEZicEh2OXhUMkIwb1h2TzVuSjV3clFrU2lBa0Q4OFkxamFmd2RqdGhhZEZZOURPdHA5QVlpWmNEX1Q?oc=5",
+       "source": "연합뉴스"
+      },
+      {
+       "title": "밀가루 떨어지니 빵값도 내렸다…파리바게뜨·뚜레쥬르 가격 인하(종합) - 뉴시스",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1jamJfZWxNcktVZ3loQzdPcW9IRlBobTVkUXBvOHJ2ZDVnRks4T2F6VUd4dnA5UElHdHp0TzU3MFJ1NWYtbGQ0b0lsTWtwQjFObWlsOXhvcnhHbGplcVBEYtIBeEFVX3lxTE5yeTdZOHVFZlUwRFVXLUdmM3hLdS1Rb3lRbUxvYVVtZlJJUTZyNmx6b2xfZ0pQeHBsQ0wxbUVQLW5ra2k1Ym9tS2toNWxJQjZLMGFHVlZ6WTVJRUp2bmJZVWE0WmwtTktCSDN2NmE2amJXRVdmR09vYQ?oc=5",
+       "source": "뉴시스"
+      },
+      {
+       "title": "뚜레쥬르·파리바게뜨 빵값 인하…케이크류 최대 1만원 싸진다 - 중앙일보",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HNElhVTQwN3BGZENNTm9tcmNFalZ1bklEN0huZzRIeGh6TnhJaDhSQ2J0NXNuZlFKVko5c1JXS1kxTWVYbmhvTFFYcmlQaDlaUWI1UzJn?oc=5",
+       "source": "중앙일보"
+      },
+      {
+       "title": "파리바게뜨·뚜레쥬르, 내달부터 빵·케이크 최대 1100원 ‘가격 인하’ - 이투데이",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5oZUU5OWdxMHNFS0dxVTVrVjJlc2Jwak1GRGJxUzBwYnNOdThrNzZBR1c0OE52SGRQNVpzSGpkcTJ0cTVJbTI2REtmVU1BeWZXYWl2Nw?oc=5",
+       "source": "이투데이"
+      }
+     ],
+     "auto": true
+    },
+    {
+     "date": "2026-08-14",
+     "title": "뚜레쥬르, ‘아그작’ 케이크 美 서부 직영…",
+     "summary": "이날 관련 보도 20건. 대표 기사: 뚜레쥬르, ‘아그작’ 케이크 美 서부 직영점서 선봬 - 한국금융경제신문",
+     "source": "한국금융경제신문",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBoMUJGTVN0cmpZSE1RbGpNTmtwQkw4ejdBYVJBM0hNcGhKQkhNUUJzdE5xU1FDN0VMLS02T3FSSnB4NnptN2VtUWNwSXdpNzcydUdNNjRUbE1ldGNMUFBBOHcwXzhnRlgzRk9BStIBcEFVX3lxTE1XeFBmVnVkaXNodmxucFp1dmNvTU5zdDRnNUthMTZqclZKaXlBSU9pQXYxTVBhaTh1NnR3SExpTmxCQjJHaGVfRFdzZWZkSHlJeTFPNW1sa0dlUFJoSnhTN0NtaFNzQ2NRTV9PNDBJVVI?oc=5",
+     "related": [
+      {
+       "title": "뚜레쥬르 '아그작' 美 상륙…한국서 뜬 '깨먹는 케이크' 해외 공략 - 전자신문",
+       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4yRnZ3S3VtdWR5QjVRMXB5VWl5UXJhbG5Cejdjdjd2c0NkSkl6Wnhibmc4b3Vuak0yOEttcDJsVzR4ZlNYeGEwclVCTG1GQQ?oc=5",
+       "source": "전자신문"
+      },
+      {
+       "title": "'과일 아니고 케이크' 아그작 美 상륙…뚜레쥬르, K디저트 열풍 주도 - 월요신문",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE43Nm5JY1VpNFN4WDA2aG5yRWZENkhleGF0UzR4VU1mUEJmcmd2NHc3bHVLMllEYkRkVVU1TVIxOXpXamNaQUI3ekJiUUNTVDZrR2R3UFFxUTdLbl9pVncxcW92S2s5ek8xWlE?oc=5",
+       "source": "월요신문"
+      },
+      {
+       "title": "복숭아야 케이크야?…뚜레쥬르, ‘아그작 케이크’ 시리즈 미국 진출 - 식품저널 foodnews",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5aX2EtakNIR21qWk9nOUJFZXRJTmlleTR3Z25ZR3d6emJITWpmTEV4cElsU2ZXaWVvSHY3VkQ1UDNVUk9UUG9CTTBNNF9WT01nUUZmRmh5UXRtQUlfbGJLRDh6Rl9WalRET0xKaFpR?oc=5",
+       "source": "식품저널 foodnews"
+      },
+      {
+       "title": "뚜레쥬르, ‘아그작’ 케이크 美 서부 직영점서 선봬 - 한국금융경제신문",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBoMUJGTVN0cmpZSE1RbGpNTmtwQkw4ejdBYVJBM0hNcGhKQkhNUUJzdE5xU1FDN0VMLS02T3FSSnB4NnptN2VtUWNwSXdpNzcydUdNNjRUbE1ldGNMUFBBOHcwXzhnRlgzRk9BStIBcEFVX3lxTE1XeFBmVnVkaXNodmxucFp1dmNvTU5zdDRnNUthMTZqclZKaXlBSU9pQXYxTVBhaTh1NnR3SExpTmxCQjJHaGVfRFdzZWZkSHlJeTFPNW1sa0dlUFJoSnhTN0NtaFNzQ2NRTV9PNDBJVVI?oc=5",
+       "source": "한국금융경제신문"
+      },
+      {
+       "title": "뚜레쥬르, '오픈런 열풍' 아그작(AGJAK) 美 서부 직영점 출시 - 푸드투데이",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1EUlJpNzF3aG9jZ1I4anFna1lCMU0tSVRZUmprSTRKc0psMXJ2Nk1qU3pZSmkzTURfMUtlLU9nQWdJS2NNRS03MVZuVFZsRVBKa2czelBIcEJNY1UtbU9mVEFSN0lRZw?oc=5",
+       "source": "푸드투데이"
+      }
+     ],
+     "auto": true
+    },
+    {
+     "date": "2026-10-15",
+     "title": "뚜레쥬르, 호박·흑임자·고구마 담은 가을 …",
+     "summary": "이날 관련 보도 20건. 대표 기사: 뚜레쥬르, 호박·흑임자·고구마 담은 가을 간식빵 신제품 5종 출시 - 넥스트데일리",
+     "source": "넥스트데일리",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9YLUljMlRqUnlIQnFpb1pQR3V0NGw1c2cxV3FQaEJKOWdxY2dXRVdZUTk4b0lvZEMxUHUtWkZlUlprdm9JZ2NWbHBMMUlYQ2Y3MTMxQ3RDSTlHeDFNTVZSU0VvU2NOc3VoMktLSWIyRdIBc0FVX3lxTE53bEc3WTdQZ0dmTm5XUF9ZVjJZb25fVWVQelhqRGZaUWhSQ3FLekZEY1VFNWRZS0YzcVhTZHZRVy0wcVhaNWRNa0ZmUnhicU0yX0h2amdUY3p3YmQ1TXgxRERlSFNXTktrRTEyNDY1anpxcjQ?oc=5",
+     "related": [
+      {
+       "title": "뚜레쥬르, 가을 간식빵 5종 출시…호박·흑임자·고구마 활용 - 뉴스핌",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAzaG5rYWpOQTZvMWVZRTFGN0VMbEh4emE5S0g1dmJyd1ZZMTZRd1FZMnZEc2FnS0pOLUNTVndEZ2I1MnZZU2M4TEd4QVBFeDRuMzF4QWhnRFJoWmpI?oc=5",
+       "source": "뉴스핌"
+      },
+      {
+       "title": "\"호박·흑임자·고구마 담은 간식빵\"...뚜레쥬르, 가을의 맛 신제품 5종 출시 - 머니투데이",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNWU5uSUhrX2NJanVLbXJvcWdkN21OSGY1a0JzWl83aF9PLXRQakJyc21FckFNcEtfS2JmMmFRWTRSb1VBOGJLd2lvWmJhLXVMQi01WWI2LVZydzF4VVN3bFNKVDZlNG1KT2fSAW9BVV95cUxNVGk3OXV5a3BNcUtnMzNoLTVGWTdvSV9wbHY3WnE0amNoLUdyRU85T29JdC1xdHhDcGxKOURja0RzYmZ2c1NyT2ZYQklpSWZRNjVxNG5SSklEYWs2aGIyU2JIakRGcmVINlQwbGREbW8?oc=5",
+       "source": "머니투데이"
+      },
+      {
+       "title": "뚜레쥬르, 호박·흑임자·고구마 활용 가을 간식빵 5종 출시 - 전자신문",
+       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1OcWYxV2VBbmZMNnZRWjRjUm96Um9YSWdyVlpPcXJ2cTNnNG56Zmpsa0o5dWtQa084anBfR29tZjVyRTZvdlh5QUFPZzRJUQ?oc=5",
+       "source": "전자신문"
+      },
+      {
+       "title": "\"가을을 빵에 담았다\" 뚜레쥬르, 호박·흑임자·고구마 신제품 5종 출시 - 뉴시스",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE83bFNkNUFrVDNjanh1clF6eGpxMkZXYmVJOHBWSG1UT1hNZzVGRlF6OE1KUXNlRWZlQW1qRzFoNjZlSlNobUg5aXdydWdRMnZrN0hZS0NqNkFNY05DMF9tRtIBeEFVX3lxTE9HMWZQc0JGYlZLSnVmRG52VDlKOXRPYUZKTjRfam1vVjVDY3hac0VobU1FTFJtOWg1aGtoWThqbDdrS1U0a3Bpcm5sZHF0TFhKRU5waTVpRkNFREUyekF1Ni1mUzgzVjVnWndOeG1kMFp3dXB2QnR4NQ?oc=5",
+       "source": "뉴시스"
+      },
+      {
+       "title": "뚜레쥬르, 가을 식재료 활용한 간식빵 선봬 - 한국금융경제신문",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Zbl9PQXpMV0NUb2JBNXVWLVRCTHczQ1VnQk01XzExWjZRSDc4eGNPQjFsVWgtWDBCdF9hOHVIZjJZX19qWDhGNGRsZXpaUWlhZDk4bjhuX1RHMnJWWnlsaEE3b0NyQmVBQi1KS9IBcEFVX3lxTFB2SGVxN3NJck1mWTZYWGtlZmFIUzFmNnJCZktJNnhBc2NzQXM4U3pCVTd2VXowb0FSQjk5Zmk2QW9fdWNuVlJXekU5QlFzSURmMXR2T2VBRWhKbkgwXzA1V0hMd0pQQnJuRDFzLTREVjM?oc=5",
+       "source": "한국금융경제신문"
+      }
+     ],
+     "auto": true
+    },
+    {
+     "date": "2026-10-30",
+     "title": "뚜레쥬르, 토스페이 도입 기념 케이크 출시",
+     "summary": "이날 관련 보도 28건. 대표 기사: 뚜레쥬르, 토스페이 도입 기념 케이크 출시 - Chosunbiz",
+     "source": "Chosunbiz",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMUQtQTJfYXowRHJNX0NtVUotVHRtNGhCUzlUa0h6S3JtR0lHOEd3S202VHN2RVM3czNQcHd1N09neF9XUEFweERIZENCWkZLZkExNHkwSmc1NDJKQVNwaDZwZmxDdTc0MF96TERrSEw5QXd1Zjk0bnJGckpVXzNSTTVvUFhad9IBmgFBVV95cUxNT3Yxc1pka3o2THprb29BQ0pIUHFvLXpmd1hpTTZFNDA2akg0X1ViTk05a1FtZ2FJRzhoVHhpOFktajFhbnFOcFM1MGFhVnFMVEJSMWVKMUc0WDBPSkRPTnhHY2J1aUcwTGtLd2tSZEplZTFZS2tQM2pQQTE5a2lMeUxydVY3aF84RkpiUE9uT3lIeXJBQ0hUSEx3?oc=5",
+     "related": [
+      {
+       "title": "토스페이 붙인 뚜레쥬르…'100원 케이크'로 고객 잡는다 - 전자신문",
+       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1xWU9vZ3k5MmtoT2lWd3JmN1RUaUJob0FtN2l4dFVyNG9BRlltUmtiUEJURVo3d1BhNDI5NVJGNW1XSjkzNkFjc19ZazE5Zw?oc=5",
+       "source": "전자신문"
+      },
+      {
+       "title": "뚜레쥬르, 토스페이 도입 기념 케이크 출시 - Chosunbiz",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMUQtQTJfYXowRHJNX0NtVUotVHRtNGhCUzlUa0h6S3JtR0lHOEd3S202VHN2RVM3czNQcHd1N09neF9XUEFweERIZENCWkZLZkExNHkwSmc1NDJKQVNwaDZwZmxDdTc0MF96TERrSEw5QXd1Zjk0bnJGckpVXzNSTTVvUFhad9IBmgFBVV95cUxNT3Yxc1pka3o2THprb29BQ0pIUHFvLXpmd1hpTTZFNDA2akg0X1ViTk05a1FtZ2FJRzhoVHhpOFktajFhbnFOcFM1MGFhVnFMVEJSMWVKMUc0WDBPSkRPTnhHY2J1aUcwTGtLd2tSZEplZTFZS2tQM2pQQTE5a2lMeUxydVY3aF84RkpiUE9uT3lIeXJBQ0hUSEx3?oc=5",
+       "source": "Chosunbiz"
+      },
+      {
+       "title": "\"100원에 즐기는 신상 케이크\" 뚜레쥬르, 토스페이 할인 행사 - 뉴시스",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE05LTllWkYzSHdmanJfcDYxMGhfaDFPaFo1c3Ewcll4ang3NElpTUF0OWxxakhyb0pBSnk4UVNHRGlYSDQ3cngwT3ZReEtBaWhoQXpLZmI5SmM1c3dJUFkxQVRn?oc=5",
+       "source": "뉴시스"
+      },
+      {
+       "title": "케이크가 100원…뚜레쥬르, 토스페이 도입 기념 - 글로벌이코노믹",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWGl4RzdEN2Z3R2NvMDZucUVMQlhJelVOeFAzcEVHcV84ei1qeDNwRThrYUN4cGNweDEteFQ5ME1Lc0daZjlBdXJRWlYzbG9CWVNlV1BpVzhTT29Za0dDT1BoajJLVDJPUTAxVGNQSmlzY2JfdGtjRVlRZ2ZsTEtZTkZwcThjSDJVWDV3?oc=5",
+       "source": "글로벌이코노믹"
+      },
+      {
+       "title": "뚜레쥬르, '토스페이 케이크' 출시…사흘간 선착순 100원 이벤트 - 연합뉴스",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1FSUFPb01MTW9odnZtMExNZ2ZzZ2c1bGVWQzBtOWNZSWk2T1VyaU1TYjVpb3R6eHRvaTFqTUNRVDlJWVV6UXA0a1NzWUxjR2dBM21vU0FQenpkQUnSAWBBVV95cUxNMEI1WWwtV1lzMDJoelY4OWR0YUZ0ZHNFRy1ZNHNhRDBRRzkxTml6dDlPV0JhTk5PWDdFeUNDZzRuMFVBOHdmUXF2TWdUYlpGWXFROE1LM3dMcktyWmV0MDE?oc=5",
+       "source": "연합뉴스"
+      }
+     ],
+     "auto": true
+    },
+    {
+     "date": "2026-11-02",
+     "title": "뚜레쥬르, 美에 ‘K-포도’ 알린다…샤인머…",
+     "summary": "이날 관련 보도 31건. 대표 기사: 뚜레쥬르, 美에 ‘K-포도’ 알린다…샤인머스캣 수출 지원 - 헤럴드경제",
+     "source": "헤럴드경제",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1WeTZ4VWdtVTBIQ1VlTHRabDcxcVRxWUo3SVVxZTNWYU90ZEV5eWo4clVnQkJPYXBEeTltbThJS2lvZGEyYmtLT2ZyZE84MmxaTGZEMVp3?oc=5",
+     "related": [
+      {
+       "title": "뚜레쥬르, 미국에 'K포도' 알린다...\"샤인머스캣 수출 판로 지원\" - 머니투데이",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9FeElpOXFNc3ZqaXNXQXlScm9ReGRadlFGLU1DVGJsY05Va1VWYXVqMzhObWdMc1QxUWhKeWlVeG9rd1JKQmV6QnAwcDZxYk8yb3VQY3U0NThjQlBwQ24tbGpFYl9mOFFJdHfSAW9BVV95cUxNZGwzeTZrZ3hJd3E4TFhHbldBWTRjOVRjU3VvcXRsd0pUMlhkanl6eXdWWUtOQUxicXg3dXJqTW4wUV9CajJqa3oxOWFIQjhZVUsxMTBMTEdOdUNkeEpHOWVXMDlrdlZHQkJXTGRkd0U?oc=5",
+       "source": "머니투데이"
+      },
+      {
+       "title": "CJ푸드빌 뚜레쥬르, 미국서 국산 샤인머스캣 알린다 - 데이터뉴스",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE93cVZaSFFTQjNmd0NWb3o1NjJydXNTa2hiMXc1YlhndDlwcEhjemgteEV1aGdqSm5iLWd4THA1SUgtR0g4QktlbXhDc1hnSmhYM3JjcVBPODc4VGdTRWFXR0MzdzE?oc=5",
+       "source": "데이터뉴스"
+      },
+      {
+       "title": "뚜레쥬르, 美서 샤인머스캣 베이커리 출시…한국산 포도 수출 지원 - 전자신문",
+       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5iaVVvcDBnbzM4dE04anFod0FnbXJRMVI0TENMd0dMMlpLUmFUSmxxR3BhWldSTVBlcmtfc29iMkd1amtUNHV3LS1FcjNYZw?oc=5",
+       "source": "전자신문"
+      },
+      {
+       "title": "뚜레쥬르, 美서 국산 샤인머스캣 메뉴 출시…농가 수출 지원 - 연합뉴스",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BUWV3NlNYMHBFVWdZZjFEZkM2Z3hhYkpqQWVheFdEcGpRV2d0QjFXWXZwYmp5b0c0ZzVEc0NZWUJDQzBhNnFyN1dKOEJUd0YxYkNlNTZjZlRmZG_SAWBBVV95cUxNMzZGbG03YU11d1REZ0F6elBpTlk1Ym84ZUFkZkVqN2xjb1k2N0dERU9IX0cwN1ZEZFBZZ3l6V1hvOTVTY3c5Q1FOYUhIWXdNcjAyMWV5cVhtRER6UjNNWVc?oc=5",
+       "source": "연합뉴스"
+      },
+      {
+       "title": "CJ푸드빌 뚜레쥬르, 美서 ‘K-포도' 알린다…샤인머스캣 수출 판로 지원 - 뉴스웍스",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBXUFRoNm95S0JBNy1ka3BlZU5tM2ZqQ1dFVmNDUUU3Sm05aElGTXdJQUhPV3J2WlZIT2liRjJYZ1NaRFlGZEx4b2FjQ18yangzSHk1YWhOZVlleExJT2hvNUNrT0ZlWTJobUYxa3ZGc9IBc0FVX3lxTFBscE9NdElvODhXS1lza3p0X0N3WWtaczRRdE1hMWZsZnE2YkthZzhzaUxaTHpiU1FXR1dPT3d0TVpNcmNNYklZaHYxZmY4TEt0NlpGRVgtckI0MTFUV2x1UDQwM0NOMVJCN2VIM3F2MUVuSDg?oc=5",
+       "source": "뉴스웍스"
+      }
+     ],
+     "auto": true
+    },
+    {
+     "date": "2026-11-05",
+     "title": "뚜레쥬르, 브랜드 모델로 배우 이도현 발탁…",
+     "summary": "이날 관련 보도 26건. 대표 기사: 뚜레쥬르, 브랜드 모델로 배우 이도현 발탁…홀리데이 캠페인 - 연합뉴스",
+     "source": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hQXEtamhRaVVndlMzSVVuMnRhWlpYTzdOcUV0QkViTjNjeVdlRG1yelEzWXJka1psM21VSnVzRUh2WElkTHd1OFV6eVBuT2xYejdkM0RlV0ZKMGPSAWBBVV95cUxNcUdxYVdmdzBnZVBvazJ2NHpFVFlXdUJtOGRHMEtPUWVEN1E1U0FTU0o2T0VCQnVtR2lCTnUyMVNwZzBKcXE4dmhsc2dxVHFETEVtNFVEOVRhblM5SmlmbFo?oc=5",
+     "related": [
+      {
+       "title": "배우 이도현, 뚜레쥬르 새 얼굴로…홀리데이 캠페인 전개 - 연합뉴스TV",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1IZHJFRUtpU2pjVHhWT0VmYldEOTlMRGZFejBaeW9TSEotUWh1MS1xOTRIblZfdDc3dnNuR0o1Z1ZobmtKNEd1dUpVTERDR1BKcHk4SUxmVFpxQXJsVG9ENmpmdGVsTEU?oc=5",
+       "source": "연합뉴스TV"
+      },
+      {
+       "title": "뚜레쥬르, 브랜드 모델로 배우 이도현 발탁…홀리데이 캠페인 전개 - 매일일보",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5HSC1tNVdsa0ItVWszemVHVXdMUUVvWFdFY0NMS2Qwb2hYb3ptZG15WXBXNm9pOW91Nkl6cjVzdjRXU1ZHa3g4WmVEUWtxZ0RwTzlKU2Q4OGZoY0RrdzlZZE0wWEI?oc=5",
+       "source": "매일일보"
+      },
+      {
+       "title": "\"천만 배우의 반전 매력 더한다\" 뚜레쥬르, 배우 이도현 모델로 연말 캠페인 돌입 - 식품음료신문",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9qWkNWMHdHQWkybFBHYUEydzVDVlJNNm9jNE0xQ1otSVIyeTh0bXpoY0h5bmtnT2FzVG11dUY1cG9hY3lYY1BmNFBaWFhfaVd0T0hmS3FCRnI3aFRtZFNTajZNZVFYcXBpVUlIQVd3dw?oc=5",
+       "source": "식품음료신문"
+      },
+      {
+       "title": "뚜레쥬르, 브랜드 모델로 배우 이도현 발탁…홀리데이 캠페인 - 연합뉴스",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hQXEtamhRaVVndlMzSVVuMnRhWlpYTzdOcUV0QkViTjNjeVdlRG1yelEzWXJka1psM21VSnVzRUh2WElkTHd1OFV6eVBuT2xYejdkM0RlV0ZKMGPSAWBBVV95cUxNcUdxYVdmdzBnZVBvazJ2NHpFVFlXdUJtOGRHMEtPUWVEN1E1U0FTU0o2T0VCQnVtR2lCTnUyMVNwZzBKcXE4dmhsc2dxVHFETEVtNFVEOVRhblM5SmlmbFo?oc=5",
+       "source": "연합뉴스"
+      },
+      {
+       "title": "뚜레쥬르, 배우 이도현 모델 발탁…11일 홀리데이 광고 공개 - 지디넷코리아",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5vR0VtekFhcXdRa0tOT2V4QU91WUlsM29XTHdKYlhtX2RBZTF2cExkTVA4RklaaVRtVmt2eXhxd01HNVhHTFFTN2RmZFgzS1JVel9rV3l3?oc=5",
+       "source": "지디넷코리아"
+      }
+     ],
+     "auto": true
+    }
+   ],
+   "spike_notes": {
+    "2026-05-08": {
+     "signature": {
+      "type": "관심층형",
+      "why": [
+       "특정 연령 집중: age40_49, age30_39"
+      ],
+      "mo": 6.53,
+      "pc": 6.53,
+      "male": 6.5,
+      "female": 6.75,
+      "age_cv": 0.23,
+      "weekday": "금",
+      "driver": "뚜레쥬르"
+     },
+     "summary": "급등일 전후(−3~+1일) 뉴스·게시물 중 많이 언급된 주제입니다. 상관관계일 뿐 원인은 확정되지 않았습니다.",
+     "candidates": [
+      {
+       "title": "\"말차빙수에 수박 스무디까지\"…뚜레쥬르 '여름 메뉴' 나왔다",
+       "date": "2026-05-08",
+       "source": "한국경제 외 1건",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80b3Y4V0pkTXlUTC14dGlhUWUwZzV0RWl6dTRyV1JBYnJFVXgxTGhMMlo3a0ZXUERmQW9ENExRV3RoNU80RkZYY29RdmNycWtCOEZIOVNrRkM2dw?oc=5",
+       "relevance": "약",
+       "kind": "뉴스"
+      },
+      {
+       "title": "뚜레쥬르, 여름철 겨냥 빙수·스무디 신제품 3종 출시 – CJ 뉴스룸",
+       "date": "2026-05-08",
+       "source": "CJ 뉴스룸 외 1건",
+       "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxOV0JJeWJ2d0dYWWVKTjNPaF9BVC1oeHFqWVhINzl6OEItNHZoYVh0SGltTmF6bFQwclVmaGhobkdsa1diRElwNWNuMnAxVC1JekVodEJYWGs1clhwN205OW1GblFZZTE1NzFRbzBtb0lTbWhPaU9fbGpoNGRMaWI5SnAtWWNmRWZhUXN6UG1IWU5JSnl6cGp3RDI0SC1KZUhtZkloeGY5b3Q3U3pBc1FjZUY3cmw5TnRyN3JPUTBDbEhZMjhaS1h1UUx5MFVzOS1VZExBRTlWR3RjVkpNZklnWTdPNTRCaWRvN0RfdUpjdjZVMndBRzZTYlhndUU4WHB2UTAwaEgxbURpV01KVXlMYW1yWTRUZ0p4ZmdVZkZYTXVGZ3RKTHlrMG1jTkxsRWs2cUN3aDVuY05ubGJM?oc=5",
+       "relevance": "약",
+       "kind": "뉴스·뉴스(관심층형 표적)"
+      },
+      {
+       "title": "“다이어트 중에도 맛있게 뜯어요”…파바·뚜레쥬르 건강빵 경쟁 후끈",
+       "date": "2026-05-09",
+       "source": "매일경제 외 1건",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4xQ1IzS0MwSmpYaTI1UFVsMTdqQXJiV0p5ZWZKSzN2S0owWVJoV1paMUZLVDhtMUY4YmNIR0pETUw2SmtiRDdYNU85UFhPLVdIQUFfeUxn?oc=5",
+       "relevance": "약",
+       "kind": "뉴스·뉴스(관심층형 표적)"
+      },
+      {
+       "title": "'매장 수 vs 수익성' 베이커리 양강의 서로 다른 확장 전략",
+       "date": "2026-05-06",
+       "source": "스마트투데이",
+       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5TM1F1alZYRlA1bm41TjJaRWhCUUhlZE5UZi1QTmVwWTJrUGtVY04wNTM5SjI4c1lkem5rQlp0S3RoQXBybVVzZ19sYUdDczQ4MjhQaVFrWVN1ZkZRYzZB?oc=5",
+       "relevance": "약",
+       "kind": "뉴스"
+      }
+     ],
+     "auto": true
+    },
+    "2026-03-27": {
+     "signature": {
+      "type": "관심층형",
+      "why": [
+       "특정 연령 집중: age40_49, age30_39"
+      ],
+      "mo": 3.98,
+      "pc": 4.54,
+      "male": 3.91,
+      "female": 4.18,
+      "age_cv": 0.31,
+      "weekday": "금",
+      "driver": "뚜레쥬르"
+     },
+     "summary": "급등일 전후(−3~+1일) 뉴스·게시물 중 많이 언급된 주제입니다. 상관관계일 뿐 원인은 확정되지 않았습니다.",
+     "candidates": [
+      {
+       "title": "뚜레쥬르, 'SLOW TLJ' 신제품 4종 출시",
+       "date": "2026-03-26",
+       "source": "전자신문 외 8건",
+       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9xajBjeHhkaXFMc0lLT2wzOWtQVHhJdzc5bjBSTmIyU0lQalV4ZnVRLUxtdE9XdGZBMmc1dDk0b0ZhQ1ZQeHJfYXNrSmpjdw?oc=5",
+       "relevance": "중",
+       "kind": "뉴스·뉴스(관심층형 표적)"
+      }
+     ],
+     "auto": true
+    },
+    "2025-12-24": {
+     "signature": {
+      "type": "관심층형",
+      "why": [
+       "특정 연령 집중: age40_49, age30_39",
+       "여성 상승이 더 큼"
+      ],
+      "mo": 12,
+      "pc": 7,
+      "male": 7.79,
+      "female": 13.29,
+      "age_cv": 0.35,
+      "weekday": "수",
+      "driver": "뚜레쥬르크리스마스케이크"
+     },
+     "summary": "급등일 전후(−3~+1일) 뉴스·게시물 중 많이 언급된 주제입니다. 상관관계일 뿐 원인은 확정되지 않았습니다.",
+     "candidates": [
+      {
+       "title": "뚜레쥬르, 美뉴욕 맨해튼에 '매디슨 스퀘어 파크점' 오픈",
+       "date": "2025-12-24",
+       "source": "머니투데이 외 3건",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE90ck54dmdnNWhxMEpjV3JtYTIyV2FvNlRtOFY3MFVTUzNrUmprOUJXZUJrOTkyZkYwS25DWHJyeXdiUmxMR2tiZ0dRU1JhRE9fMHdCaGRJX2hLemd0RmktaHVfdDdKWWxtM3fSAW9BVV95cUxOWDByZjVpWGdBNVN3OE1QMVNrZmIxU0xDVUZ6QzJnMDlPd3BMOTdNekR5NlZIZHBieE54dFV6Rld0OU9pc3RWTV93RnlSSzhxaV9TWmlubDFOaWthTFhUbzI1RDdfX0hfUlVyRGNyUVk?oc=5",
+       "relevance": "중",
+       "kind": "뉴스"
+      },
+      {
+       "title": "뚜레쥬르 X 산리오, 올해 크리스마스 케이크는 이거다! 최대 30% 혜…",
+       "date": "2025-12-23",
+       "source": "여행픽 외 1건",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9IRHB1dzF0LUVHZEMxb3lTTkZLWjFUN3R3S1FkZ0lxRVJVTGkzRjVjVy04S1hTSnB6bHRCUGdwcUs2cmxZOWhxU0hPYWhTVWtJQ181TDViMEJOSkJwd0dLbWxUaDJpcERXcktxYQ?oc=5",
+       "relevance": "약",
+       "kind": "뉴스"
+      },
+      {
+       "title": "뚜레쥬르, 뉴욕 맨해튼 핵심 상권에 직영점 출점…미국 동부 공략 본격화",
+       "date": "2025-12-24",
+       "source": "브릿지경제",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1VR2QzZkVVV3BOYnNkaDZVTVh0TG9aYU5ULW1WeWV1aUhkak5tNnNrbmpnMHd0X05TZ1lZaGlVeW5BZFJkTUtzcjQxcGxrVU5HaTZiV0toVl9Bdw?oc=5",
+       "relevance": "약",
+       "kind": "뉴스"
+      }
+     ],
+     "auto": true
+    },
+    "2026-03-13": {
+     "signature": {
+      "type": "관심층형",
+      "why": [
+       "특정 연령 집중: age40_49, age30_39"
+      ],
+      "mo": 4.77,
+      "pc": 5.24,
+      "male": 4.91,
+      "female": 5.02,
+      "age_cv": 0.32,
+      "weekday": "금",
+      "driver": "뚜레쥬르"
+     },
+     "summary": "급등일 전후(−3~+1일) 뉴스·게시물 중 많이 언급된 주제입니다. 상관관계일 뿐 원인은 확정되지 않았습니다.",
+     "candidates": [
+      {
+       "title": "뚜레쥬르, 빵·케이크 17종 가격 인하...물가안정 동참",
+       "date": "2026-03-12",
+       "source": "한국경제 외 9건",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5iWGZncFhJMU1oVlF1OWRqQVZhUEkzYmRUblkxZW1iWFM0NC1STzM3M1RuY3FCbFU4dGZXczE1Z1hPbXpGcERPc3I3aXdFZFloS1VTQW5QZFowZw?oc=5",
+       "relevance": "중",
+       "kind": "뉴스·뉴스(관심층형 표적)"
+      },
+      {
+       "title": "K베이커리, 한국서는 가격 인하…\"미국선 안 내린다\"",
+       "date": "2026-03-12",
+       "source": "미주중앙일보 외 1건",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5qck9CcVpKUGVBMnY5djFzZkhOdXpCd0E5R3pQYjVXM3BiTzBEdU5FM3VhVkZtVlpzbHhiSTgwRkRCTVZzSFNYM1YwUXFaVnBPXzJBMXNtMHpKWVFERHRGVll3?oc=5",
+       "relevance": "약",
+       "kind": "뉴스·뉴스(관심층형 표적)"
+      },
+      {
+       "title": "CJ푸드빌 베트남, ‘뚜레쥬르’ 생산 거점 확대…대규모 인력 채용",
+       "date": "2026-03-10",
+       "source": "더구루",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE56ZW03eFhHeVNUaGNPRk9QQXRGWWN6c0V4SGdkSWFIaGlBcWNmdlgtd0Q3a0pLQmtTSEZmZGIyaEVsSVhwZ2c3SHNESzR3Wk85ZGladEt5eEkzT2FuUGhldDVB?oc=5",
+       "relevance": "약",
+       "kind": "뉴스"
+      }
+     ],
+     "auto": true
+    },
+    "2026-09-18": {
+     "signature": {
+      "type": "관심층형",
+      "why": [
+       "특정 연령 집중: age40_49, age30_39"
+      ],
+      "mo": 3.81,
+      "pc": 4.51,
+      "male": 3.99,
+      "female": 3.97,
+      "age_cv": 0.27,
+      "weekday": "금",
+      "driver": "뚜레쥬르"
+     },
+     "summary": "급등일 전후(−3~+1일) 뉴스·게시물 중 많이 언급된 주제입니다. 상관관계일 뿐 원인은 확정되지 않았습니다.",
+     "candidates": [
+      {
+       "title": "투썸 이어 뚜레쥬르까지…띠지 벗긴 4만3000원 케이크, 제품사진과 격…",
+       "date": "2026-09-16",
+       "source": "뉴스워커 외 1건",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE55TVgtS2pBR0NkaG5wdFNveUJLdVdoZW9NeHpwaDc4Nk5mMVBaOFBoV3kzYUhwNXNKdS1Wa2FDMVVvS21WeENxRUV3MS0waXFVc0Zsb21qSk5EWnNINHd3eW1FX2lsYnlUaVV0WGRwdmnSAXRBVV95cUxPSnJqRXVQaWRaUDhhV2kwLTVyMTVpRTN3Tm9HY0ZIaFdGaUJic3VJbDVjRTRDbzhhdVUyU1hYQzRLRW1KNzB6Uzl5bF8wR1VPakwtcndjaEFXU1ZpZy15ZW52cVB1T1lnc3ZfSUZuS0h5azJYUA?oc=5",
+       "relevance": "약",
+       "kind": "뉴스·뉴스(관심층형 표적)"
+      },
+      {
+       "title": "CJ푸드빌 뚜레쥬르, 캐나다 토론토 첫 상륙…3년 만에 2호점",
+       "date": "2026-09-17",
+       "source": "더구루",
+       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1XTWk5ZHVLS1lhZGZEajJFS0hueUpkajBraDBYd1hzTFIyM3hyQUxQUFlEOExoMU1pdW9jLWtWek9HVU91cUZheURCQUhzWFA4eTUxOTFtc20wdWxFM3pXbjAxYw?oc=5",
+       "relevance": "약",
+       "kind": "뉴스"
+      },
+      {
+       "title": "미국 현지 사로잡은 K-뷰티와 K-베이커리, 올리브영 미국 1호점 오픈…",
+       "date": "2026-09-17",
+       "source": "팸타임스 FAM Times",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE01NENBNTdOcEJEVldpeTJNU21WUm5GWHdvQWo3T25pWWVUc05hZm9sUVhrVXV2VkFxT2V4OHhSTGx5LWJyZ1FHNFJoalVsOGNzVkY3anJpRTJrTWdKVF85TWxKNC0xejlzVEhxbElB?oc=5",
+       "relevance": "약",
+       "kind": "뉴스"
+      },
+      {
+       "title": "\"넓고 쾌적하고 없는 게 없다\"",
+       "date": "2026-09-17",
+       "source": "캐나다 한국일보",
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9oUF92SW1ha3BjdlFYSlZxUzdPSkpJeXhSekdPRmdLa0FsMEowaWVLOEVmQWx6eGwzWGZzY0ItLTRRdkw3MzZGVFdjUmx3aEJIQlRN?oc=5",
+       "relevance": "약",
+       "kind": "뉴스"
+      }
+     ],
+     "auto": true
+    },
+    "2026-11-13": {
+     "signature": {
+      "type": "관심층형",
+      "why": [
+       "특정 연령 집중: age40_49, age30_39"
+      ],
+      "mo": 3.58,
+      "pc": 3.48,
+      "male": 3.54,
+      "female": 3.74,
+      "age_cv": 0.28,
+      "weekday": "금",
+      "driver": "뚜레쥬르"
+     },
+     "summary": "급등일 전후(−3~+1일) 뉴스·게시물 중 많이 언급된 주제입니다. 상관관계일 뿐 원인은 확정되지 않았습니다.",
+     "candidates": [
+      {
+       "title": "뚜레쥬르, 이도현과 홀리데이 캠페인…케이크 사전예약 진행",
+       "date": "2026-11-11",
+       "source": "FETV 외 10건",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1d2ozaXNPelRmZ1dKUDUzZmhVMG51VzBfQVRVS05mTGRRc0pfdE8zYjROa2tnY25KbktzUW9xRlVycjI0TmNGb2oxWHBFaDdCRTRUX0pLOHBmVjhSY3hnUEF6cDgyYVpl?oc=5",
+       "relevance": "중",
+       "kind": "뉴스·뉴스(관심층형 표적)"
+      },
+      {
+       "title": "CJ푸드빌 ‘COMMON EATS’ 브랜드 론칭 간편식 시장 진출·배우…",
+       "date": "2026-11-10",
+       "source": "여성소비자신문 외 1건",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAwdi1tRHRZZ2ZGYjVUaXdzTFZ1TlVoWXVDWVJscGhhS2k2MWdKWEE2VWE4ZThVVmlucVVCZGR1cUtheFNnUVV1VFp3bkx2UGxlNXdnT2hRUHh3NHdLZ2RyQ1h1bG9BQQ?oc=5",
+       "relevance": "약",
+       "kind": "뉴스·뉴스(관심층형 표적)"
+      },
+      {
+       "title": "CJ푸드빌 뚜레쥬르, 印尼 이어 말레이 ‘할랄 인증’ 획득…현지사업 탄력",
+       "date": "2026-11-11",
+       "source": "더구루 외 1건",
+       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5FYTViRDZ3VU5zT2hscHU3bG9HQlFzcDUyUUFGcGo1VXRkN0ktVGJia3VPcDEzelNNRGVnaVdEYXpJdUZfaHdyMVM2b3BmYktGSzZuV0NJVGp4VE1xdG9feUUwZw?oc=5",
+       "relevance": "약",
+       "kind": "뉴스·뉴스(관심층형 표적)"
+      },
+      {
+       "title": "'90초마다 1개 팔린 케이크'의 변신…뚜레쥬르, 이도현 앞세워 연말 …",
+       "date": "2026-11-11",
+       "source": "테크M 외 1건",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1NNXFzOUpUT3lBTkQxTUhDY1FJcWxPRHhpX1NhRHBXcnpCTlEtdUhTS1NZSktCWGNxcnVjNGFDTncwSTE4T2xvMmtnbzhvNS11b3l0OC1HVWoxVTM3Z2lYcVFabHlJQdIBakFVX3lxTE0wR05lNzExUUh2SFBWNmg3VVI3Z3pXN2pNRnhnSGdueWN1RFRLaG5RZEROMzU0MU9XNXhoRGhWcGdPV01qdW1mR1ZPS09va2FZbDhyc05XT0RtdUp6cHlZZUg2OFNfSVpTa2c?oc=5",
+       "relevance": "약",
+       "kind": "뉴스·뉴스(관심층형 표적)"
+      }
+     ],
+     "auto": true
+    },
+    "2025-12-31": {
+     "signature": {
+      "type": "대중 화제형",
+      "why": [
+       "모바일·PC 함께 상승",
+       "전 연령 고르게 상승"
+      ],
+      "mo": 2.94,
+      "pc": 1.74,
+      "male": 3.35,
+      "female": 2.79,
+      "age_cv": 0.06,
+      "weekday": "수",
+      "driver": "뚜레쥬르"
+     },
+     "summary": "급등일 전후(−3~+1일) 뉴스·게시물 중 많이 언급된 주제입니다. 상관관계일 뿐 원인은 확정되지 않았습니다.",
+     "candidates": [
+      {
+       "title": "뚜레쥬르, 신년 케이크 ‘2026 유니콘 드림’ 선보여",
+       "date": "2025-12-30",
+       "source": "한국금융경제신문 외 10건",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBBbC1kdVpvWVhsY0F2OVplQjNwYlI4VC1QWFRGcjZjSEFGLUdCdk5XMW9QRkJEQm5feUpqbHJjWVgtalk3dGQ5bjNWaEJLV0E5MklJVThPU1NGcXJ0VGJKLTRJcjZWa285cVNJb9IBcEFVX3lxTFBaSWVoaFJLcEwzcV9EZTZhTGxHWklfQldkSXNCaVUzYmo1ajhBaWd3aDB3SUVUZlJDaGF1b1ByVkdnTk40UVRzVEppUHFXaWpmWm9VaXBMbjFNNmp1UzhsYmhLczgycmh3NVFSRWI0d3o?oc=5",
+       "relevance": "중",
+       "kind": "뉴스·뉴스(대중 화제형 표적)"
+      },
+      {
+       "title": "뚜레쥬르 '유니콘 드림케이크'·도미노피자 'LA 치즈폴레 갈비스테이크'…",
+       "date": "2025-12-30",
+       "source": "뉴스웍스 외 1건",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE92LUkxbDNLTkR2ZVFSdUhabkFCMWZsRnhnR1hPcmluaEFmM1JHTG9oV0ZpZThSNDFUdlVnOFd6ZHY3eEcteG0xeU51bVcwb2lIOUVLV2FwOFBhc2FVeFpmRS1MWENZWkRsc0NTTDg4a9IBc0FVX3lxTE9UVkZZSU45VnQ5TFhJaURmYXhnX3pqY3VISXpBWkdGd1BNU1M2cFE1SEpzUnNwcWoyRE5SczgyMDdqMVFsM25DbWhQWnVndjdLbVRyeGZlU2ZHM01CZVZqR3NxTHY2VkZ1SzhublZuajFUekU?oc=5",
+       "relevance": "약",
+       "kind": "뉴스·뉴스(대중 화제형 표적)"
+      },
+      {
+       "title": "빕스, 스테이크 간편식 2종 출시…“연말·연초 홈파티에 제격!”",
+       "date": "2025-12-29",
+       "source": "오늘경제",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAyd2xtRmV2R2xrTzJSaU5LVE1EWXN0TFg0S1JmOGJIZTMwT2hIcXNGanRPWDJkbWt0bFZxVHlCb0xtd3NEWGhUSFR3SjhvRHhfdzZQZ1pHTUI0YURYQ2tpXzItVmZ6ckxxeVZNQVJ2QzVBdDQ?oc=5",
+       "relevance": "약",
+       "kind": "뉴스"
+      },
+      {
+       "title": "“LA 파바에서 만날까?”…미국 휩쓴 K베이커리, 매출 1조 간다",
+       "date": "2025-12-30",
+       "source": "매일경제",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE92dmo1Y1V2bGFPRDJQWUlpLTZmWGtvMDVET0dpT3haODlmRUFhWHRjVTVnYUU1YlUyd3hnN0Z0QjBpV2RYR19nOGNWMW1BSU9qRVpLYTVB?oc=5",
+       "relevance": "약",
+       "kind": "뉴스"
+      }
+     ],
+     "auto": true
+    },
+    "2026-06-18": {
+     "signature": {
+      "type": "관심층형",
+      "why": [
+       "특정 연령 집중: age40_49, age30_39"
+      ],
+      "mo": 2.39,
+      "pc": 2.33,
+      "male": 2.26,
+      "female": 2.48,
+      "age_cv": 0.25,
+      "weekday": "목",
+      "driver": "뚜레쥬르"
+     },
+     "summary": "급등일 전후(−3~+1일) 뉴스·게시물 중 많이 언급된 주제입니다. 상관관계일 뿐 원인은 확정되지 않았습니다.",
+     "candidates": [
+      {
+       "title": "뚜레쥬르, ‘아그작’ 케이크 입소문…제품군 더 늘린다",
+       "date": "2026-06-18",
+       "source": "헤럴드경제 외 7건",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4Mk1hV1lRdmRXa05PN3laNGQwOWFrajl5UEJDSXNxSWtMenNPUjRROS1QX0RJZm1OemRaXzFJZGx1OUo3UUV0Sm1DTjBNbk95M2hqbUdR?oc=5",
+       "relevance": "중",
+       "kind": "뉴스·뉴스(관심층형 표적)"
+      },
+      {
+       "title": "배민, 파리바게뜨·뚜레쥬르 마감할인 … 음식물 폐기 줄인다",
+       "date": "2026-06-15",
+       "source": "Chosunbiz 외 6건",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNUFGREVmNDRiSUpjTlkxTmhZOXlFX0hPdGNDZlRaX3ZyZmVKWXhPWlNkRzZHTE9IR3VndUN2Nmo3aW8tRXlldERtQ0RaeFd0ank0bDRkQ1JicFQ5T3BwYjVha2QxRW16cG9iMVRhbVdRZDFlbllhQ0dmSkVrS3h3dU90ajY5UdIBmgFBVV95cUxQZHp2eVZpOTB5cWpvSm1ickloVUxzbVJXa1hnZDJESTFOU2hDUnFtaGlaMUlHYzJHYlo3bS1lQzhvUHgzbm50a3E1QkhXY25hRXNKMWFyci1DcjRqLUtpX0V5ZEhkb3IyZGNzLWkzb3k1MWRrQjR1dUprNEdza2xMUmVfSUtZaHNuR1hSOFFiLXhKNEd0bkt5UU1R?oc=5",
+       "relevance": "중",
+       "kind": "뉴스·뉴스(관심층형 표적)"
+      },
+      {
+       "title": "뚜레쥬르 ‘아그작(AGJAK)’ 케이크로 디저트 시장 메가 트렌드 주도",
+       "date": "2026-06-18",
+       "source": "파이낸셜투데이 외 3건",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mQzFjLW9LSGFOeHdxeXVYM3p0MnB3TElabTBpbnNDYmNhMmpwVDBFeFBibWNEa1RpdFlXb3FBa3VVTW0wM1JMVDNpaWJUakdLUlY4NkQzX3Eyc3NzUjNZMm9WcXFSLVZ6ZlHSAW5BVV95cUxQZXRfTWthd3hSbDRYTEozSUlvMzF1a08tR21Ja1NId2tFX3lLUzM0VmVhOXFETkpUTkFuajZqUnRJOVF6QWFDSnNLR0xaRGlpV3lRV1ZpOHZyRURBT0hsbkFQdW9ZZVdGdk9wc01kZw?oc=5",
+       "relevance": "중",
+       "kind": "뉴스·뉴스(관심층형 표적)"
+      },
+      {
+       "title": "배민, 마감 시간의 빵을 살린다… 파리바게뜨·뚜레쥬르와 손잡은 이유",
+       "date": "2026-06-15",
+       "source": "ER 이코노믹리뷰 외 1건",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aTTA0UnQwMWZ0QmJNQkpiREtpdmdnbW5Rc2dtRWV3NlVFcXNTLV91OGYwTUNScWpaaG1wM1BKU204ODdkRkU0ZXVCZ1M1LTI0UHNLUG1mdGg3V28tUWx5MnVNV0VfWlJiMG5kZg?oc=5",
+       "relevance": "약",
+       "kind": "뉴스·뉴스(관심층형 표적)"
+      }
+     ],
+     "auto": true
+    }
+   }
+  },
+  {
    "job_id": "a84d1300-fd9d-48e7-b728-14b63b95421b",
    "collected_from": "2026-12-08T09:47:32.469Z",
    "keywords": [

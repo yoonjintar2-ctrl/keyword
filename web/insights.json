@@ -3,6 +3,661 @@
  "note": "보조 지표·이슈 데이터. keywords 중 하나라도 현재 분석 키워드와 겹치고 날짜가 맞을 때만 표시.",
  "analyses": [
   {
+   "job_id": "317a181f-8f03-4416-aac9-3fe3acc7e953",
+   "collected_from": "2026-12-16T10:32:23.027Z",
+   "keywords": [
+    "BMW",
+    "BMWX3",
+    "BMWX5"
+   ],
+   "start_date": "2025-12-16",
+   "end_date": "2026-12-15",
+   "collected_at": "2026-12-16T14:12:44.626Z",
+   "auto": true,
+   "sources": [
+    "구글 뉴스"
+   ],
+   "search_terms": [
+    "BMW",
+    "BMW X5",
+    "BMW X3"
+   ],
+   "notes": [
+    "네이버 검색 API 키 없음 — 블로그 발화량·화제글 미수집"
+   ],
+   "aux": [],
+   "issues": [
+    {
+     "date": "2026-04-06",
+     "title": "BMW, 4월 온라인 한정 ‘4시리즈 컨버…",
+     "summary": "이날 관련 보도 25건. 대표 기사: BMW, 4월 온라인 한정 ‘4시리즈 컨버터블’ 2종 출시 - 오토뷰",
+     "source": "오토뷰",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nSHFxUHpxOVFPQjdfTFZsSG5tUk5jZFoyUnBPQXRDbHBCYVFuTnZKVUNRU2RrWGlBcGJadGRLYUNwdzRqbnFHbjU2blp5RGhlNXJVQnY1aEx2VzQ?oc=5",
+     "related": [
+      {
+       "title": "BMW 코리아, 4월 한정판 '4시리즈 컨버터블' 2종 출시 - 전자신문",
+       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA5di1QbmwxZnZ5Wlp6QnNfTGttOF9YanJPZlVTSG5KMlZYeGxxSGpWTkpuYmRyUmRWVmgxWXBPaXFjWFBpeU5KaFFsNUNMdw?oc=5",
+       "source": "전자신문"
+      },
+      {
+       "title": "BMW, 온라인 한정 에디션 ‘4시리즈 컨버터블’ 출시..가격은 8040만~9920만원 - 데일리카",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5iZF9nRUNFeUxmZU0xMDBPQXJaUXh4aXQxckJfX2tfVkNISmNwSzQ0TC1Ha2Y1LW04Tk5fSGdFUU9jUXFvTzdXUi1GODVwal9JTHdTc0RyRnJyZWhQZGJILWVZRXBZMU85Q2laZnlsX0dmTGtOMVE?oc=5",
+       "source": "데일리카"
+      },
+      {
+       "title": "[신차공개] BMW ‘4시리즈 컨버터블 2종’·JLR ‘레인지로버 SV 블랙’ 출시 - 동아일보",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5kQjB5VWdmQTI3TldoRjVwZnUzay1iMkRRNHFGWEw1MnRRVFZjQjRVY0ZYMTRIRzFZdGF0LUpoOHpucFpqWk9POWx5QWNhREwwTGgwRF9OSmY4eXQxeVlCbkpOcmRUQkRIMnRKaGcwWdIBZkFVX3lxTE9QRndVX3FhSHFyQ0JWVFVCcnZSU2JILXR3cWRqX21RTTNQYUkyTDNVYTlwVDd1OTR5WmthbTZESW5CbUtMdmZDVlJ0WDhLb0ZnODZPcF9NZHo5SVlyb0hTQUVvZkxtUQ?oc=5",
+       "source": "동아일보"
+      },
+      {
+       "title": "BMW, ‘BMW 4시리즈 컨버터블’ 2종 출시..4월 온라인 한정 - 탑라이더",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9vZ3BwaXlta3hLcXpDTlZEOTQtM2hTMUlQaHJvWTNzMWNWNEpPMWJlUk5GNVNMaDY5VWpIYTZHZVliaXVnckxJQ3V4d0tIWnNtSGlQTW1iemlHekxEenZ0US10Y2s?oc=5",
+       "source": "탑라이더"
+      },
+      {
+       "title": "BMW, 4월 온라인 한정 ‘4시리즈 컨버터블’ 2종 출시 - 오토뷰",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nSHFxUHpxOVFPQjdfTFZsSG5tUk5jZFoyUnBPQXRDbHBCYVFuTnZKVUNRU2RrWGlBcGJadGRLYUNwdzRqbnFHbjU2blp5RGhlNXJVQnY1aEx2VzQ?oc=5",
+       "source": "오토뷰"
+      }
+     ],
+     "auto": true
+    },
+    {
+     "date": "2026-07-22",
+     "title": "BMW 알피나, 2028년 韓 상륙",
+     "summary": "이날 관련 보도 24건. 대표 기사: BMW 알피나, 2028년 韓 상륙 - 전자신문",
+     "source": "전자신문",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE40SFVreV84aTFLQ1ZsTUp5cFV1dTNsbnhYMlBUTTRaWUc2V2M5bjR6N2lmcGs5YXRPQWF0VXM0TWNlLTktSXZIVE00RW50dw?oc=5",
+     "related": [
+      {
+       "title": "벤틀리와 경쟁...BMW, 최상위 럭셔리 브랜드 '알피나' 승부수 - 지디넷코리아",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0tc0ZyM19fcDlNOFpsMS1SWTFHY0N6TzlycW1ldF90djEwNDkzQl8yTFRKYWZDRzJNX1REM3VRemk5VTJfVFFjM1hCYng2TGJFX29veEpn?oc=5",
+       "source": "지디넷코리아"
+      },
+      {
+       "title": "BMW, 프리미엄 위 프리미엄 '알피나' 상륙 예고 - 비즈워치",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpb1E2QjZTSm15dzAxRFhkTWNZT0dMYnV2ZmJNSjlFZ1dTbGhRcUUzek9fM1BOeVdmMk5OZ1FjMUliVC1jVnpPbjI4dU9iLWwzT2xWdUxxemt0MzlaX01jR3VPZmtDRFdfOEhDYQ?oc=5",
+       "source": "비즈워치"
+      },
+      {
+       "title": "\"한국에 럭셔리 수요 충분\"… BMW, 최상위 브랜드 '알피나' 들여온다 [CarTalk] - 한국일보",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE53Z0hZMW9fUWV6Y1J5VnFId3ZjOU1uRTFhUnBGcTNKVnVFdU1FVmxTZWpuQm1pS3FwMVlTZ1NQVm40WF9SUzVxOUxBOFE5ZVRUODg1cE1zbnprTXgwWXdNODVZSDEyTXFWZktkUElR0gFzQVVfeXFMT2FNVFVFWTJBdmhiQzBxR3lYMlZRQndBQUJucXZrVXVjOVdzYVRjT0pPWjgxVVVZS2xTaDJzdzhkdnBmSl9WVC13Rm5SVkV0TkRrYk9WcW52Z1JWRlRzYlI2NVJQbVN2LUJDNVpUdVpBT3pETQ?oc=5",
+       "source": "한국일보"
+      },
+      {
+       "title": "'BMW 알피나' 2028년 국내 출시…마이바흐·벤틀리와 경쟁 - 연합뉴스",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3YU5yS0wwa1RCOUNOUUZFS0IxTmI0cl84cDVlWmplLWEydTJfR0V1WTA1TW5qVm1jaVVyUzBsLXQ1Z2hzY1V0dkNGM2xsaXNnU2VQVHk3ZEQtbjjSAWBBVV95cUxPbURScWpYSlA3YjRTR2dkSFdZLUxfMVU4RVRpaF93OW9Jc0pVZXNyVm9YclJRaUlwVFpMLWt3Sjh4aWpUYS1UcE9jLW1wUXl1b0Z0dVJYR1djRHRiSEYwVXo?oc=5",
+       "source": "연합뉴스"
+      },
+      {
+       "title": "BMW 새 브랜드 ‘BMW 알피나’ 공식 출범 - 중앙일보",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE83cy1fQzNxNFNVckNrR0hVZGoyZnJzSVplM0NTR3p3eld3bENIaUZOdzU4LWNFQ3ZlamRWbDJ6ZXg4dWE3VTNHcGJNaG1hN2NHcG5nNVd3?oc=5",
+       "source": "중앙일보"
+      }
+     ],
+     "auto": true
+    },
+    {
+     "date": "2026-10-16",
+     "title": "BMW, '더 뉴 7시리즈' 사전예약…1억…",
+     "summary": "이날 관련 보도 22건. 대표 기사: BMW, '더 뉴 7시리즈' 사전예약…1억6000만원부터 - 더팩트",
+     "source": "더팩트",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwZXJDQ19ZMTRvSS15NzZ1cFZPZllNYlNjTVJCSjZXWjNoQ1dFRzJuMGsxQlo3TDU4RjJZeVVKXzFFMVBYTVVCSEZwT3V4NTdOUXV0c3cxTGxGUdIBVEFVX3lxTE53RC13alJyQW94UDlzaENGYjZrbkNxakpMREo0d2I5UFk2MzBBQVNsU3NjUDJ5YW90cldJLUUwRE5XSm1PSGRLd0FxNFNlQ0tUYWlOQw?oc=5",
+     "related": [
+      {
+       "title": "BMW 코리아, 온라인서 '더 뉴 BMW 7시리즈' 예약 판매 - 연합뉴스",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5obW5xQktaeHhLZ21PWUpMRUJjMmRVNWVPTXVJNkt6TG9ENEd5YTNoMmFaaHlwMTczNFhjeVBWVElaajliVjJ3NTNpakRLV21OdzEzT3RYSndFVjjSAWBBVV95cUxQSTNycXVHc1JQaF9MRU9oQTVzYWxmVW43ZkZHTUxKZElLVVN6M2cwZ1hPQXZyNG5xM25kWDY5eUhlMXhwTWg2bTZZRHNqMUU1ODhabV8zbVdNVjFhNVl3Z3E?oc=5",
+       "source": "연합뉴스"
+      },
+      {
+       "title": "BMW, ‘더 뉴 7시리즈’ 사전예약… 1억 6000만 원부터 5년 보증 - 오토뷰",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBISGd1RnIxb0hDOGhjZFdIel9FOGVlSjJHdnFYdFM3YUFSMEQwNFJJd2UwTl8tcDlHTWVmRmJNQjgyb0ZRcUVoRGVFdFBrWDk2MEFndlVtNVF6OHZF?oc=5",
+       "source": "오토뷰"
+      },
+      {
+       "title": "’더 뉴 BMW 7시리즈’ 사전 예약 시작 - 연합뉴스TV",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ITkkwVVVwRnNSXzY2blIzU19MV1JKelo0UGNzQ3NHVE9Ya1NTbHY0SlN1S1lGbW1KTy1zaUo4Uk5NU0xDSEE0TTVMbGVmbGc2LUZ3MEN6Ulo2VmphaTN5TWRnQ1BmR0U?oc=5",
+       "source": "연합뉴스TV"
+      },
+      {
+       "title": "4년 만에 바뀐 BMW 7시리즈…1억6000만원부터 사전예약 - 조선일보",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qSWo3Y3BUbUZqVDRBQUJURjZfY1ZydzBrQ2JVOTJTTXlRWXJQaUJ5aEdVZHVlUVVMN2k0Y2JVNGFyWFpMWGloNW02SzJoSVdLUXppQmszZENpSU5WTzJHREhLSkpUaGZXSTY5YkIyWklETVVHLXFlbVVtLVZFTWM?oc=5",
+       "source": "조선일보"
+      },
+      {
+       "title": "4년 만에 확 바뀐 BMW 7시리즈…신형 사전예약 돌입 - 디지털데일리",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8zbXVlZmdvVGgwODNXclF0VUs3a29JLXJUR0J3N2ZmeVhjaDY2bktyLWE2d0tpQnBIeFl5cUo0ZmU3UDZoZ0ZhdU9BNWtqMVFERzgxWFRfclRQMTU0dU9wZHRB?oc=5",
+       "source": "디지털데일리"
+      }
+     ],
+     "auto": true
+    },
+    {
+     "date": "2026-11-16",
+     "title": "BMW, ‘더 뉴 X5’ 사전예약..1억2…",
+     "summary": "이날 관련 보도 38건. 대표 기사: BMW, ‘더 뉴 X5’ 사전예약..1억2000만원부터 - 탑라이더",
+     "source": "탑라이더",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBYODd0UnVSVFVUbUVUTFdFYmEzUnV2UjI1SFFWcGxtS3h1NHJQNncxUzl4aHgxanVPWmlNdHVFQUZ5QmViNlFpWFpJT01BampyaHFGRzVXYmZSQUVQSHRJemtTTEk?oc=5",
+     "related": [
+      {
+       "title": "BMW코리아, 5세대 완전변경 '더 뉴 BMW X5' 사전예약 실시 - 전자신문",
+       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0wb09wV0VCdnFvVkstQjRaeC1NdTlGWUFDQ014UHZ3N2l2X0VUbktLXzc3dmhVVzg1ZzctOTExYkVrX0R6NURveno0OVJtQQ?oc=5",
+       "source": "전자신문"
+      },
+      {
+       "title": "BMW, 5세대 완전변경 모델 '뉴 BMW X5’ 사전예약 실시 - 오토뷰",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBZSWNoazZvTFZ5V1VqMUwxQmEwYXlEaEhQcU14ejVXRGlTQ1N6Z1lxWkNvMDhSV0tTclg2Rk9tWE9ieVdyMTkwdnJTeUwxWHZnYnFYZDV5YXhfMDBH?oc=5",
+       "source": "오토뷰"
+      },
+      {
+       "title": "BMW, 5세대 신형 X5 사전예약… 1.2억원부터 시작 - Chosunbiz",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9XWENISEJIVU5GUnFkZ1FVdFotcGFoUTlXMGF2Tml5Y1ROb0hHdml5bVcwT05QcWlBQmhUbDRPR1ZXLUxDMXoyWktVY2xfUlgtMDdPT0VlVUpvR3JYb09BOFlxVUdvZUNhUlc0RC13Zk45RmsyN1VpbjROWlM4Vk3SAZMBQVVfeXFMTUYxSG5nMUpJSkVJMzMxWTl0d21vRlNPLW1Nd1lSM2FZMFNpR25xbFhPVlViOXE4QjQ0Z05HbldabW0yOVZTVXoxYkpaRkNCVHdHcktlOVpVTlpJWDV4cnI3Qm9EdjVhcWRGam9zbEdfc2YyejltV2oyVGpmMGdkUjdTUjdPaHdrN1lLcFpqMjc2dDBR?oc=5",
+       "source": "Chosunbiz"
+      },
+      {
+       "title": "BMW X5, 실내부터 주행 기술까지 새 단장…사전예약 시작 - 지디넷코리아",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jYkViRlI1TVlCbm5paGNjTmRHc1ZXeEJCU0xMV1BrUFBHV3JpSE1qQ0RYN1lROFo0a1pFZmRCRzE2WXRvRHRLRjNGMlBkTGxfX29uWEd3?oc=5",
+       "source": "지디넷코리아"
+      },
+      {
+       "title": "BMW코리아, 5세대 'X5' 사전예약…1억2000만원부터 - 매일일보",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBGR2E1VjZsa29ydVl0bkNsSlhrZllUY2x4LUUzdEJIS04tZEgtVlVQdkhEWTM4THdLQ25ia1gyT2dQVVBadFZTdG1SVnB6NmFZMzQwbWgzczI5Zll0ZXVrc0VBd1k?oc=5",
+       "source": "매일일보"
+      }
+     ],
+     "auto": true
+    },
+    {
+     "date": "2026-12-02",
+     "title": "‘더 뉴 BMW X5’ 국내 출시",
+     "summary": "이날 관련 보도 24건. 대표 기사: [포토] ‘더 뉴 BMW X5’ 국내 출시 - 한국경제",
+     "source": "한국경제",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaRWw4eWJWY1llS3BFRjFhUjVFSlh1alBlTFFVM25HYWJ3YXVUUmdtcmJZUmRjUEY1bXBvTHJBcjNjNlhQMkNGbHg3R1JHb04yT3VOOWZuZGxKUQ?oc=5",
+     "related": [
+      {
+       "title": "BMW, 8년 만에 완전 변경 ‘X5’ 출시… 차체 키우고 사양 강화 - Chosunbiz",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA3VWxGVDJFalNreE5fNzdaOWcwSUlUcmhYZjdZS1NwNGFyWm82SDB1VHlWUjlTZmxSWjVGeUgwQ05vR3JnMXBPZGZkWkg1LWZRNW9SX3FpTnh6NXBhaUFyb3Y0dU1lemNLREdZb243MGlmMzlKR0NjdXFhV0xkMjjSAZMBQVVfeXFMUEJBTmd6S09ZMHptcnJmc01nRmV3eTVQMkxGTnRCX0NpQlZJWGk4ajhLUzg5eGtjVS1DNFU2MWI1cTQxTDBrNHJKTTNpSk9GcndQcmdCeEVmMlREUkxIcFV3Tjc1aEtmeHVPZmRBTkx6ZGpqelJKRmY3TDRKVVNrcndIV3NFMWh4aVRHbmJONjN2dUpB?oc=5",
+       "source": "Chosunbiz"
+      },
+      {
+       "title": "[현장] BMW, '5세대 완전변경 X5' 韓출시…\"최신사양 추가에도 가격인상 최소화\" - 뉴시스",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5PZ0dzQlhSWnE5TWRidlBGekZZMFBrZndxbUlJN19vb0ZwOXdfQXA4WTgzay1zSmRCVHh4T29TNzhsMDhsYlZIVWhKOXhtMFp4Qi14ZUdGUi1UZFNfVGo1N9IBeEFVX3lxTE1fcHI3UFIydEVLVFF5YjVqY25RZ2lnNkFWWXp6RFFPYi1nblVPUHpNZGthUkotYjdITlp4Um1CRXBrYmpKS2Z3YVZWajQyT0RjOWJqVUVQS3l6WVQ0NmgxRjJxdEc5b3BpNHdhRERsY3c0bC0xalhxMg?oc=5",
+       "source": "뉴시스"
+      },
+      {
+       "title": "BMW ‘X5 풀체인지’ 출격… 가격인상폭 ‘90만원’ 묶어 - 문화일보",
+       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE91OThvVmZPczJnNUgyTF9xMjFnM1YyZncycVJyRUdSenp0UWVjYk9pWkpKLVZNSVA3NDA1VWRmRF9ZYWIwSWdvODdHZE9FcjF5?oc=5",
+       "source": "문화일보"
+      },
+      {
+       "title": "8년 만에 확 바뀐 BMW X5 출시…한국에만 글로벌 유일 기본 사양 적용 - 한국경제",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5EdVphdXNQbkJzOVdtZk50Vk83cXhmLWx6b2pveDUwSC1rZ1dtZUlibmVwSXRtX0VfVEQ3UVVBeG5qc01jdE0yVzlfQVJ4VUhpeDhIU0J6Z1VDZw?oc=5",
+       "source": "한국경제"
+      },
+      {
+       "title": "'SAV 원조'의 귀환…BMW 신형 X5, 8년 만에 완전변경 - 이데일리",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOLTR0ZUxUcWVRLVpiSmEweDMycllOWjN2TGhIS2c2TkthcUVvSFBOXzBzblJHSTc0SjJKUUEzTUFwSHJESWtmUFNpbm5KQWplbUtTNmJnZ3cxZmhlVXJpN0haTlZjRHhYVnNKMUJSTUc0V2lJM2dYVnRJN1luMTg1NQ?oc=5",
+       "source": "이데일리"
+      }
+     ],
+     "auto": true
+    },
+    {
+     "date": "2026-12-15",
+     "title": "BMW iX3·기아 셀토스·아우디 A6, …",
+     "summary": "이날 관련 보도 38건. 대표 기사: BMW iX3·기아 셀토스·아우디 A6, 자동차안전도평가 1등급 - 뉴스케이프",
+     "source": "뉴스케이프",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9MZWw4VEJTR3JyMW9Xek12Y2pJdUhmNUZ0UTJYbmlsLUxQajA5c2ttbnU5M2FCVG5ON24zTUNoOHZRRGgwdEFZTTFvN3doWmhhTy1HNFJTWWRzN1loNmttcjNleXBYaHROcWNwMtIBcEFVX3lxTE5kcWx1NHIwZUgyU0JENXpBY3JjWEYwUEVXc0pjc2hlWjNwM25BX3JfQjdqX2dhdjhmOUNPUG1MSmY0dVFwUWRzMFBKbnRQQmFCV1N3ejRmMTV0eE1RVHdoNW91bTlLaUQtXzZaeEJZRUk?oc=5",
+     "related": [
+      {
+       "title": "자동차안전도평가 BMW iX3·기아 셀토스·아우디 A6 1등급 - 연합뉴스",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE53X0pVUnc5ZVpqUHRnZVZocHhiRDVScDFiWWNoV2h6UEZrOXViZG9uTVptWjRKYzNJeXcwMlI4b1M1ZFo1cnBmcFBPSlZ2ci1BUjdtRmhlMmgtNGvSAWBBVV95cUxQNG1pb3dsTEs2ckZsRzZmZF8yQ0tLOWdxbEpBY1lqS055UXZWTjhaWmlCYl94eW1xSjRRMlV0UTUzVDVPUjE2QnJ1bEt3bFpERGlyTjJVNWRCOUVEN3JzWmk?oc=5",
+       "source": "연합뉴스"
+      },
+      {
+       "title": "“기아 셀토스·아우디 A6·BMW iX3 안전도 평가 1등급” - KBS 뉴스",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3S0dUTUZZMDhCM1lSRlJicnJYckJNY0h0TVN1eU52aWtsbTFNWnk1eHZMSlhMcDZsVHdlMGFTZndvMmlkaTY4d29ndjFwUWF2ZEt2Y0prXzhqdHc?oc=5",
+       "source": "KBS 뉴스"
+      },
+      {
+       "title": "BMW iX3·셀토스·A6 `안전 1등급`…현대 ST1 등 4종은 5등급 - 매일신문",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1QNXRUcWkxOFZ2aERRMEU5cG84eUowRGZJWGt3dnhmNHdxVXNtMHZ1c0ZFM2ZqUnM2R1o3Q0hCaGxlQVA1ZGFHS2FJLXRZejR5TFo4dG9RcHRBWVdoQ09lRkdB?oc=5",
+       "source": "매일신문"
+      },
+      {
+       "title": "BMW iX3·셀토스·A6 안전도 1등급…2026 자동차안전도평가 결과 공개 - 서울경제",
+       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1QOGlhT3g1eEZxVVlBN2loTXdHWjdZN3hpUEdnQmdKenEwei1BWXFYNnZjQnhKRllOTXNpYTd6TG44X1YyV0FRejlfN2xWR3NxNmfSAVNBVV95cUxPZGhOYXVZS0hSY3RrbGcwMUVtSTdpa2diRnI5S3NJb2Y0UHZhcmtKSVlnejhKRUpXNnUyMzJHcFRvdHhHYlVaVWNoamQzcFRvQy1ySQ?oc=5",
+       "source": "서울경제"
+      },
+      {
+       "title": "올해 가장 안전한 차는 BMW iX3…국산차 중 기아 셀토스 유일 1등급 - 이데일리",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdU1uYTNVZmtjSk5hanEwQ0FRLWF2UlpFS21nb292UUdNNEthNjBQeVFWZGxzcm9pS3d3N1pOYUxfeVdwWnczUWNPdjlabkhST1NyZF9EYThIam94YWwzQlp2bE1HTmltcHhOTEpnOEhHdWtkT0UxVGd2NHNjSFFhTw?oc=5",
+       "source": "이데일리"
+      }
+     ],
+     "auto": true
+    }
+   ],
+   "spike_notes": {
+    "2026-12-04": {
+     "signature": {
+      "type": "관심층형",
+      "why": [
+       "특정 연령 집중: age50_59, age40_49",
+       "남성 상승이 더 큼"
+      ],
+      "mo": 2.25,
+      "pc": 2.49,
+      "male": 2.59,
+      "female": 1.4,
+      "age_cv": 0.26,
+      "weekday": "금",
+      "driver": "BMWX5"
+     },
+     "summary": "급등일 전후(−3~+1일) 뉴스·게시물 중 많이 언급된 주제입니다. 상관관계일 뿐 원인은 확정되지 않았습니다.",
+     "candidates": [
+      {
+       "title": "BMW코리아, 8년 만에 완전변경한 X5' 출시",
+       "date": "2026-12-01",
+       "source": "Daum 외 19건",
+       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE02dk80bGVScnNTcGxDVi1oQlJrY3lveWp0bWwzemUyRE9IYUZqRlpzSVBQNDhPM01aVGNkM2xIOWQ3TktyVWc?oc=5",
+       "relevance": "중",
+       "kind": "뉴스·뉴스(관심층형 표적)"
+      },
+      {
+       "title": "BMW, '5세대 완전변경 X5' 韓출시…\"최신사양 추가에도 가격인상 …",
+       "date": "2026-12-02",
+       "source": "뉴시스 외 6건",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5PZ0dzQlhSWnE5TWRidlBGekZZMFBrZndxbUlJN19vb0ZwOXdfQXA4WTgzay1zSmRCVHh4T29TNzhsMDhsYlZIVWhKOXhtMFp4Qi14ZUdGUi1UZFNfVGo1N9IBeEFVX3lxTE1fcHI3UFIydEVLVFF5YjVqY25RZ2lnNkFWWXp6RFFPYi1nblVPUHpNZGthUkotYjdITlp4Um1CRXBrYmpKS2Z3YVZWajQyT0RjOWJqVUVQS3l6WVQ0NmgxRjJxdEc5b3BpNHdhRERsY3c0bC0xalhxMg?oc=5",
+       "relevance": "중",
+       "kind": "뉴스"
+      },
+      {
+       "title": "\"전 세계 115대뿐, 가격은 8000만원\"…BMW 맨섬 TT 한정판 …",
+       "date": "2026-12-01",
+       "source": "Daum 외 1건",
+       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9uUDZMUWdDcjNQbzIyU1ZYcVNHR0oyeDhzclhfTlcwSkNTejRrRnNrRndiU1RFdGFkc3cyMFk5a0JjREhjZ2c?oc=5",
+       "relevance": "약",
+       "kind": "뉴스"
+      },
+      {
+       "title": "8년만의 BMW 5세대 X5, 세단 같은 승차감에 첨단기능 빼곡",
+       "date": "2026-12-04",
+       "source": "연합뉴스 외 1건",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzVkcyNlZQa1N4TmRkTUdMRzVmRE1iR1VvWmFZdGx3bFdjRUhmWklyTUExQ3J5WEpBZmhJdzE1LXhpZlZIdHlUUkxHVHA0MmxuZW14WGdQaGZiMTjSAWBBVV95cUxOVlBCMHNETk1uVDE5TkJ1QVp5djlURC1MVzdFVHRCWXVXRmYwdXZGeEx4bHRsczUxeGpRU2MyT0ZfWmVRYTc4RktxLTRsV1VvRUNwR2NOYkRfZnI0ejBrRV8?oc=5",
+       "relevance": "약",
+       "kind": "뉴스·뉴스(관심층형 표적)"
+      }
+     ],
+     "auto": true
+    },
+    "2026-10-17": {
+     "signature": {
+      "type": "모바일 노출형",
+      "why": [
+       "같은 요일 대비 모바일만 상승",
+       "TV·영상·SNS·모바일 광고 노출 가능성",
+       "주말"
+      ],
+      "mo": 1.42,
+      "pc": 0.97,
+      "male": 0.99,
+      "female": 0.95,
+      "age_cv": 0.03,
+      "weekday": "토",
+      "driver": "BMW"
+     },
+     "summary": "급등일 전후(−3~+1일) 뉴스·게시물 중 많이 언급된 주제입니다. 상관관계일 뿐 원인은 확정되지 않았습니다.",
+     "candidates": [
+      {
+       "title": "BMW 코리아, 온라인서 '더 뉴 BMW 7시리즈' 예약 판매",
+       "date": "2026-10-16",
+       "source": "연합뉴스 외 6건",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5obW5xQktaeHhLZ21PWUpMRUJjMmRVNWVPTXVJNkt6TG9ENEd5YTNoMmFaaHlwMTczNFhjeVBWVElaajliVjJ3NTNpakRLV21OdzEzT3RYSndFVjjSAWBBVV95cUxQSTNycXVHc1JQaF9MRU9oQTVzYWxmVW43ZkZHTUxKZElLVVN6M2cwZ1hPQXZyNG5xM25kWDY5eUhlMXhwTWg2bTZZRHNqMUU1ODhabV8zbVdNVjFhNVl3Z3E?oc=5",
+       "relevance": "중",
+       "kind": "뉴스"
+      },
+      {
+       "title": "BMW, ‘더 뉴 7시리즈’ 사전예약… 1억 6000만 원부터 5년 보증",
+       "date": "2026-10-16",
+       "source": "오토뷰 외 6건",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBISGd1RnIxb0hDOGhjZFdIel9FOGVlSjJHdnFYdFM3YUFSMEQwNFJJd2UwTl8tcDlHTWVmRmJNQjgyb0ZRcUVoRGVFdFBrWDk2MEFndlVtNVF6OHZF?oc=5",
+       "relevance": "중",
+       "kind": "뉴스"
+      },
+      {
+       "title": "4년 만에 확 바뀐 BMW 7시리즈…신형 사전예약 돌입",
+       "date": "2026-10-16",
+       "source": "디지털데일리 외 5건",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8zbXVlZmdvVGgwODNXclF0VUs3a29JLXJUR0J3N2ZmeVhjaDY2bktyLWE2d0tpQnBIeFl5cUo0ZmU3UDZoZ0ZhdU9BNWtqMVFERzgxWFRfclRQMTU0dU9wZHRB?oc=5",
+       "relevance": "중",
+       "kind": "뉴스·뉴스(모바일 노출형 표적)"
+      },
+      {
+       "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
+       "date": "2026-10-16",
+       "source": "다나와 자동차 외 4건",
+       "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOWDl3eVBRRDhRSl9vSUZCZzZZZXNrYmFFb3dqYV80UUFhYmtRMVpqZk9jODdyd2ZERjl0YTFGN0MxYzBXQUVha2Z3YXJTUkNxaGFpa1ZlQ3NuWURHN2lRUkZnT2doQ1hEWFg3ZlpneFNwMkNfRU91aVM5MlQxczRTYUlQekpJeXlTa3pLZXB3dGJvS3NNV3BnS1FNVk14anpEYURhM20yeUI4UThlQm15ZHliUUlzaGppckRSdTExSVJQblgwZFdLdk1vSExfM2dWRXVKb29LZEg5RkhVVGFLdDJxZ0h3ODhZa1htNWg1RTVDZHBVa2NnTkN5LTk?oc=5",
+       "relevance": "중",
+       "kind": "뉴스(모바일 노출형 표적)"
+      }
+     ],
+     "auto": true
+    },
+    "2026-07-01": {
+     "signature": {
+      "type": "대중 화제형",
+      "why": [
+       "모바일·PC 함께 상승",
+       "전 연령 고르게 상승",
+       "남성 상승이 더 큼"
+      ],
+      "mo": 2.06,
+      "pc": 2.3,
+      "male": 2.4,
+      "female": 1.45,
+      "age_cv": 0.19,
+      "weekday": "수",
+      "driver": "BMWX5"
+     },
+     "summary": "급등일 전후(−3~+1일) 뉴스·게시물 중 많이 언급된 주제입니다. 상관관계일 뿐 원인은 확정되지 않았습니다.",
+     "candidates": [
+      {
+       "title": "BMW X5 공개 임박, 헤드램프에 숨겨진 ‘X’ 시그니처 눈길",
+       "date": "2026-06-30",
+       "source": "엠투데이 외 3건",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA0ajJhU202Y3FUT1ptdG5PQmpHSVhkMmJHYndCbWR4Zjh2Y01jc3BxR3NPN3NNd1Y5WEowbVd4akJWNHNRYkJ5WWtBSUhZcnVJTml0YlJEbXQ2WkpNV2VnUVlwQ0xUQmJUd1p0NHRHQQ?oc=5",
+       "relevance": "중",
+       "kind": "뉴스·뉴스(대중 화제형 표적)"
+      },
+      {
+       "title": "BMW, 美 스파턴버그 공장에 '피규어 03' 투입…피지컬 AI 생산 …",
+       "date": "2026-06-29",
+       "source": "로봇신문 외 2건",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5rQ1lzcW5ldjJnaWQ5MVNaZC13ZFVYSXd6YXdBZWVDU1ZSd2J2bmszcUQ5aDVkQUpKYWt5OVdmZl9TWUxWTGRJaWRoT3hpSTlaWEZsRmlRSGxGamdrR3FZT0pUQzJTLTN5NU50eg?oc=5",
+       "relevance": "중",
+       "kind": "뉴스"
+      },
+      {
+       "title": "8분 30초만에 충전…BMW, 국내 첫 '400㎾ 초급속 충전기' 설치",
+       "date": "2026-06-29",
+       "source": "머니투데이 외 2건",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwQURLNmVISEVFODMtNHZQQlU3dENkQ1FSd21EWGxpbHR0WW1xTGRBYlZmWEdMd1U2NjVKR3htc2RmWmRpRVBtZXNnTzJXMVh6aEFPRnppR1dsQ0FZMjVHNzhINDB0bG9RczRaStIBckFVX3lxTE5jeUFXcHlfcklHN2JaTjBGTVk5ZTNjMkZBbmVvSnhiU2lybHdlZ1hmWk91RVFEeFZjTE5Ubm53M3M2RU1tQnRWSVA0QTQ4Q1dXOTRlb29lR213bUtBVjRsVTc5dmRuQXdRRGNidzJOS0xrQQ?oc=5",
+       "relevance": "중",
+       "kind": "뉴스"
+      },
+      {
+       "title": "BMW, 5세대 X5 디자인 공개... 2026년 11월 말 출시 예정",
+       "date": "2026-07-01",
+       "source": "오토뷰 외 2건",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBkMXd4ZXpUTzIzdmRyTWtfTzNDM1pkLXd3TllyZk1RYlNmSUxmNXlkZnp3Q2VlZXNaUjMyUHYyU0Q4SDVZem9TOVMwUWVIZ0RTXzV6V0NKRGhiM0hD?oc=5",
+       "relevance": "중",
+       "kind": "뉴스"
+      }
+     ],
+     "auto": true
+    },
+    "2026-11-16": {
+     "signature": {
+      "type": "PC 정보탐색형",
+      "why": [
+       "같은 요일 대비 PC 위주 상승",
+       "기사·공지·구매 정보 탐색 가능성"
+      ],
+      "mo": 1.19,
+      "pc": 1.3,
+      "male": 1.31,
+      "female": 1.08,
+      "age_cv": 0.13,
+      "weekday": "월",
+      "driver": "BMWX5"
+     },
+     "summary": "급등일 전후(−3~+1일) 뉴스·게시물 중 많이 언급된 주제입니다. 상관관계일 뿐 원인은 확정되지 않았습니다.",
+     "candidates": [
+      {
+       "title": "5세대 완전변경 ‘더 뉴 BMW X5’ 사전계약",
+       "date": "2026-11-15",
+       "source": "미주중앙일보 외 43건",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE12ODlpQWM5VHY0X21hVTRjZV9TR2J2cjhXQ1VqblhNcFppVFQ1cnRYSXcxSi1tT0R1VlRXbDVoZWdxN1gta2JuLXhNczBJYk9uUWdGLXFaajhTZUZORVB3TXNn?oc=5",
+       "relevance": "중",
+       "kind": "뉴스·뉴스(PC 정보탐색형 표적)"
+      },
+      {
+       "title": "BMW코리아, 5세대 'X5' 사전예약…1억2000만원부터",
+       "date": "2026-11-16",
+       "source": "매일일보 외 8건",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBGR2E1VjZsa29ydVl0bkNsSlhrZllUY2x4LUUzdEJIS04tZEgtVlVQdkhEWTM4THdLQ25ia1gyT2dQVVBadFZTdG1SVnB6NmFZMzQwbWgzczI5Zll0ZXVrc0VBd1k?oc=5",
+       "relevance": "중",
+       "kind": "뉴스·뉴스(PC 정보탐색형 표적)"
+      },
+      {
+       "title": "BMW X5, 실내부터 주행 기술까지 새 단장…사전예약 시작",
+       "date": "2026-11-16",
+       "source": "지디넷코리아 외 7건",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jYkViRlI1TVlCbm5paGNjTmRHc1ZXeEJCU0xMV1BrUFBHV3JpSE1qQ0RYN1lROFo0a1pFZmRCRzE2WXRvRHRLRjNGMlBkTGxfX29uWEd3?oc=5",
+       "relevance": "중",
+       "kind": "뉴스·뉴스(PC 정보탐색형 표적)"
+      },
+      {
+       "title": "BMW 코리아, 신형 X5 사전예약 개시…가솔린·디젤 2종 대상",
+       "date": "2026-11-16",
+       "source": "뉴스1 외 5건",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9leFJfOVpncVpxMGFYWThwWGY2MFRma1FrOGJjQUdleUQzQy1TeTJnek1GWWxaM3RkeU5JSml4RGRKSElnRVVSZGc3S0ZDb2F3d3ZMN0JLOEY0Z1J0a24zeA?oc=5",
+       "relevance": "중",
+       "kind": "뉴스·뉴스(PC 정보탐색형 표적)"
+      }
+     ],
+     "auto": true
+    },
+    "2026-03-19": {
+     "signature": {
+      "type": "대중 화제형",
+      "why": [
+       "모바일·PC 함께 상승",
+       "전 연령 고르게 상승"
+      ],
+      "mo": 1.43,
+      "pc": 1.51,
+      "male": 1.57,
+      "female": 1.28,
+      "age_cv": 0.12,
+      "weekday": "목",
+      "driver": "BMW"
+     },
+     "summary": "급등일 전후(−3~+1일) 뉴스·게시물 중 많이 언급된 주제입니다. 상관관계일 뿐 원인은 확정되지 않았습니다.",
+     "candidates": [
+      {
+       "title": "BMW 노이어 클라쎄 \" i3 \", 공개 전 디자인 유출",
+       "date": "2026-03-17",
+       "source": "오토뷰 외 14건",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sVjJucWFxLXF6SjJfbG9zcVdDVEJURU1JWGFRdng4bGhfNjl1YWI3RXE5WUxWeHBKS3RZR05qLWgxNHlXb3VRUWRPSWRyaTh4VjlyQmFrall1M3M?oc=5",
+       "relevance": "중",
+       "kind": "뉴스·뉴스(대중 화제형 표적)"
+      },
+      {
+       "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
+       "date": "2026-03-19",
+       "source": "다나와 자동차 외 5건",
+       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE82ZGxSY3VmOUM3WWdHLWl0X0N5VU1BZ3YwTExnMzd4Z05YWDBPeGFTUHJDcTRQOTRBYWo1eDF4Rm53a2VraDJBWGY4bVNOLTIweG94a2c2QnlqMF9xRndSYlh3UVQ0QzFBbDhhNGV2UEJuSFNUNTl1Z2VR?oc=5",
+       "relevance": "중",
+       "kind": "뉴스(대중 화제형 표적)"
+      },
+      {
+       "title": "BMW iX3, 국내 판매 8690만원부터...“고심 끝 책정”[현장+]",
+       "date": "2026-03-18",
+       "source": "Daum 외 4건",
+       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1JaEo4OE9qbkNIelE2QmpsaldILWVDWGRaOGhwTExKeThfQ2dodTJwVUNSX2Vwc2RJYkNQbUwyU0VyUG5NUVF4ODFqdw?oc=5",
+       "relevance": "중",
+       "kind": "뉴스"
+      },
+      {
+       "title": "법원, BMW ‘연쇄 화재’ 기후부 과징금 321억 취소",
+       "date": "2026-03-16",
+       "source": "조선일보 외 3건",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNM0VuenExdFhaZ0otUUd0VTVYSTBLMnVZQWJsM05sRW9KWFhZVmpmVk9xVWNIdWc4REI0VjBKZk9GaVdDN0lBZkVXX0tCMEpuRC01bXluUHVXVnRydlpzUGZ6MVlHc0p6ako3dDk0QmI2eXFXcFMwcTc3MHdsYlZhOTlFN1RSWnc?oc=5",
+       "relevance": "중",
+       "kind": "뉴스·뉴스(대중 화제형 표적)"
+      }
+     ],
+     "auto": true
+    },
+    "2026-09-28": {
+     "signature": {
+      "type": "혼합형",
+      "why": [],
+      "mo": 1.28,
+      "pc": 1.19,
+      "male": 1.1,
+      "female": 1.13,
+      "age_cv": 0.04,
+      "weekday": "월",
+      "driver": "BMWX3"
+     },
+     "summary": "급등일 전후(−3~+1일) 뉴스·게시물 중 많이 언급된 주제입니다. 상관관계일 뿐 원인은 확정되지 않았습니다.",
+     "candidates": [
+      {
+       "title": "BMW 모토라드, ‘BMW 모토라드 데이즈 2026’ 티켓 판매 개시",
+       "date": "2026-09-29",
+       "source": "오토뷰 외 3건",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9zRUtZcW9YREtJYW0ta3ZXOVNTTXJKdzd0cDRqS3hVc2hRN1pnQnZ4cGp2RTRGcW5ZNkg3MXVUXzBXdV9PYy1pdXJFOVFjWXRLSXpRQ3AyREt2Zlo5?oc=5",
+       "relevance": "중",
+       "kind": "뉴스"
+      },
+      {
+       "title": "BMW, ‘노이어 클라쎄’ Gen6 배터리로 中 WNEVC 기술상",
+       "date": "2026-09-25",
+       "source": "엠투데이 외 1건",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE05SlRZMUhZMk1ENU5LLWpUN3FXWURhUFJmVkd3M0xyeE9TYTg2QUJQN0FPYzNRUm9pYWR4SV9QUWYxQlQzbkkzcXVxMW02NE80X1VNTzVTV2k1U2F2NF9PRVhPQzZhbFhKVFVGVVg1WQ?oc=5",
+       "relevance": "약",
+       "kind": "뉴스"
+      },
+      {
+       "title": "BMW X3 신형 6,890인데.. GV70 2026, 1,572 아끼…",
+       "date": "2026-09-27",
+       "source": "Daum 외 1건",
+       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1fS0Z0SUJGdGVPbkZ4YlMwd2JSc2F2LUdCUHlPaXNZVGlCOEZLSnNiUnQwOWltakdSSzdsZWVHWHhiMmp0YXc?oc=5",
+       "relevance": "약",
+       "kind": "뉴스"
+      },
+      {
+       "title": "8년 만에 완전변경… BMW 8세대 3시리즈, 9월 30일 공개",
+       "date": "2026-09-28",
+       "source": "오토뷰 외 1건",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1HVXpZcThSYU5VcnVQYllwcXhJdHRieEo1bjRMbXAxRWJBUDFNaGxYeDl1eXUzNDVjc19wdFlrdHVDZ0ZudUJXYXVYSTgtaXM4a1U0Ul9VaTZ0RW5w?oc=5",
+       "relevance": "약",
+       "kind": "뉴스"
+      }
+     ],
+     "auto": true
+    },
+    "2026-02-17": {
+     "signature": {
+      "type": "모바일 노출형",
+      "why": [
+       "같은 요일 대비 모바일만 상승",
+       "TV·영상·SNS·모바일 광고 노출 가능성"
+      ],
+      "mo": 1.8,
+      "pc": 0.42,
+      "male": 1.44,
+      "female": 1.72,
+      "age_cv": 0.13,
+      "weekday": "화",
+      "driver": "BMWX5"
+     },
+     "summary": "급등일 전후(−3~+1일) 뉴스·게시물 중 많이 언급된 주제입니다. 상관관계일 뿐 원인은 확정되지 않았습니다.",
+     "candidates": [
+      {
+       "title": "\"간만에 예쁘네\" 신형 BMW X5의 특징은 무엇?",
+       "date": "2026-02-15",
+       "source": "브런치 외 1건",
+       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8wMFhyUVRPb242TDEySkhieU5hSE5FZE1UWnkwUnhMX2Foc1RrRVc2LWViTjZYdk5xSDBTOW5VUGNwUHVFaGlnelVwWkFkVW8?oc=5",
+       "relevance": "약",
+       "kind": "뉴스"
+      },
+      {
+       "title": "BMW 뉴 740d & 750e 사전예약 실시",
+       "date": "2026-02-15",
+       "source": "브런치 외 1건",
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFByMFJsLVNnV01FMnJGV3Q4eU8zbGpmX1pVWFhxeTdCblE0WkdlSXU1RlRvRmVHZ2pldVV2amZnU2x6ZUttcEY4Zm9LVm9IVWdpTDhn?oc=5",
+       "relevance": "약",
+       "kind": "뉴스"
+      },
+      {
+       "title": "기름 한방울 없이 도심 달린다…매력 넘친 BMW 뉴 530e[시승기]",
+       "date": "2026-02-14",
+       "source": "머니투데이",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95NmFDODJjNW5pRmFNbVk5elVlSGpFLW5BLXpxMGV4aDQ1ZGJhbVdhbUtBUG1kLWJBVDhLanpRSmlUYnNUMXlJa295cjQ1RHd3ZWJWc3lqR0NGb2d2cC1LQl9BYmFlakNHdHhVTtIBckFVX3lxTFBBaXU0QkROZGUxMGZVSjNwQ0Mycm9VRTNPMERUOEM0N2lySHR4NWZBYlgzQm9OLV82bGFjTFpsT1RnVXUyUXJYRUJJX00tNC1jcnYxVFF4S3dmLXFVd1pPNVh3T2RFZzZacW14aGRmbktudw?oc=5",
+       "relevance": "약",
+       "kind": "뉴스"
+      },
+      {
+       "title": "\"자존심 버렸다\" 벤츠·BMW, 중국서 주력 모델 공식 가격 10% 전…",
+       "date": "2026-02-14",
+       "source": "더구루",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9YYVhUQXNHdUd3YWV3TzduSFhlMjJxazBoTGg0SFJxYk51Zk5aYmJpeEwzcHdBX2pQTTVtMHZFZEtkbHJveHJtSjM3czN6MmR6dXc3RXYtd2VyVnluanI4UFJB?oc=5",
+       "relevance": "약",
+       "kind": "뉴스"
+      }
+     ],
+     "auto": true
+    },
+    "2026-01-17": {
+     "signature": {
+      "type": "PC 정보탐색형",
+      "why": [
+       "같은 요일 대비 PC 위주 상승",
+       "기사·공지·구매 정보 탐색 가능성",
+       "주말"
+      ],
+      "mo": 1.13,
+      "pc": 1.4,
+      "male": 1.19,
+      "female": 1.15,
+      "age_cv": 0.06,
+      "weekday": "토",
+      "driver": "BMW"
+     },
+     "summary": "급등일 전후(−3~+1일) 뉴스·게시물 중 많이 언급된 주제입니다. 상관관계일 뿐 원인은 확정되지 않았습니다.",
+     "candidates": [
+      {
+       "title": "BMW 320i MSP 리뷰 [1250회]",
+       "date": "2026-01-14",
+       "source": "오토뷰 외 3건",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfTXVaSE9RWXlKXzl0bUJROTg0R3lJOVZsNGtSOHhGVHhsb09WanRaOVZkaTdUN1pNdkZJWWFNMEl4emx1dFFPc21Tdmd1YkpLeFdiZkF6Y0RSVW8?oc=5",
+       "relevance": "중",
+       "kind": "뉴스·뉴스(PC 정보탐색형 표적)"
+      },
+      {
+       "title": "BMW코리아, 지난해 SUV 3만대 넘게 판매",
+       "date": "2026-01-14",
+       "source": "조선일보 외 1건",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzWk5WcGVkeHVEYUVia2QzaTZSQ1BoYWJVbThwZGN2T2o0Sm8tZk9jajdmbHJSNVhUQThwNnp1MDIyTUgwV2YtTW9qWFp4YW9BNjhsc3hxSDA1ZHk5V3FEbkNaMF9vblloLXZzRUJJX1BveF83VVloNmhZWVRBVG8?oc=5",
+       "relevance": "약",
+       "kind": "뉴스·뉴스(PC 정보탐색형 표적)"
+      },
+      {
+       "title": "BMW코리아, M 정체성..1월 온라인 에디션 5종 출시",
+       "date": "2026-01-14",
+       "source": "탑라이더 외 1건",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5yd2JlN0hPc0oxSnRONlJPdlRHbV9hZmlYYjBJZG9UX0hfY2czVWFUc0ROX2dVVUNEY2F5aXlYLVNoVU5acVRJX3pDRmtMX1NJNGRrMi1TTVQ0b3A3bWlLODR4MFA?oc=5",
+       "relevance": "약",
+       "kind": "뉴스·뉴스(PC 정보탐색형 표적)"
+      },
+      {
+       "title": "\"하이퍼카 급 기술 투입\" BMW 2027년 쿼드 모터 전기 M3로 판…",
+       "date": "2026-01-14",
+       "source": "블로그 외 1건",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ldDlDeTRucTlLZjB6SU1idG9qWEFDb1FtTTN4Y0lsMDRiQzRnTTQxUlY3RVRkRkhTengySnRJaFBlZDk3NWswaWtLOGluamF6M1ZTTFR2bEVRZ2o0LWdxUjdfV2c?oc=5",
+       "relevance": "약",
+       "kind": "뉴스·뉴스(PC 정보탐색형 표적)"
+      }
+     ],
+     "auto": true
+    }
+   }
+  },
+  {
    "job_id": "9f715e59-e582-4f13-a289-7ab015415858",
    "collected_from": "2026-12-14T07:39:36.512Z",
    "keywords": [
